@@ -26,6 +26,7 @@
   `savo-elementor.html`** a partir do `index.html`.
 - Preferir **decisões de ofício** a ficar pedindo escolha a cada frase — a
   linguagem já está acordada (ver abaixo). A Carla valoriza ação e ousadia.
+- **Drive: só o que vai ser usado** (Carla, 30/11/2026). Decisões e revisões se resolvem na conversa; na pasta da aula fica apenas a versão atual de cada peça (ROTEIRO, SLIDES pptx/pdf, vídeos, dossiê), com "(atual)" no nome. Versões antigas vão para a subpasta "Versões anteriores". Respostas objetivas.
 - Entregáveis (PDFs, imagens) são gerados com Chromium/Playwright
   (`/opt/pw-browsers/chromium-*/chrome-linux/chrome`, `--no-sandbox`).
 
