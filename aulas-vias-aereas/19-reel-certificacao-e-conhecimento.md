@@ -17,7 +17,8 @@ A sociedade já viveu transformações assim: a Lei Seca, os espaços exclusivos
 
 **[42–60 s]**
 Queremos que essa mudança chegue pelo caminho das multas e dos eventos adversos, ou pelo caminho do conhecimento?
-O Projeto Cultura de Segurança escolheu o conhecimento. Aulas gratuitas, toda quinta, às 11h11, no nosso canal.
+Nas Aulas #11, #12 e #13 do Projeto Cultura de Segurança, percorremos a via aérea do reconhecimento do risco ao resgate. O aprofundamento está na Certificação em SAVO: 32 horas, 16 teóricas e 16 de simulação realística, em turma de até 20 colegas. Link na bio.
+*Legenda: SAVO · Suporte Avançado de Vida para a Odontologia · savo.gruponitro.com.br*
 
 ---
 
@@ -27,6 +28,9 @@ Comprovantes e certificações são parte do caminho. A profundidade em anatomia
 
 A Lei Seca, os espaços exclusivos para fumantes e o cinto de segurança mostram como uma sociedade incorpora a segurança à sua cultura. A Odontologia vive agora essa oportunidade.
 
-Projeto Cultura de Segurança · Grupo Nitro. Aulas gratuitas no YouTube, toda quinta, às 11h11. Link na bio.
+As Aulas #11, #12 e #13 do Projeto Cultura de Segurança, gratuitas no YouTube, antecipam o caminho. O aprofundamento está na Certificação em SAVO, Suporte Avançado de Vida para a Odontologia: 32 horas, sendo 16 teóricas e 16 de simulação realística, com a via aérea em pelo menos dois terços do conteúdo. Turma de até 20 colegas.
+
+▶ savo.gruponitro.com.br · WhatsApp (21) 93500-3307
+Nenhum curso habilita, inclusive o nosso: o curso confere certificado e carga horária; a decisão compete ao Conselho.
 
 #CulturaDeSegurança #SegurançaDoPaciente #Odontologia #SedaçãoEmOdontologia #SuporteDeVida #SAVO
