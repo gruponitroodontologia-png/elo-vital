@@ -1,7 +1,7 @@
 # TELEPROMPTER · Aula #13 — Prevenir, manejar e resgatar: a via aérea na rotina de toda a Odontologia
 
-Projeto Cultura de Segurança · quinta, [DATA A CONFIRMAR], 11h11 · duração estimada: ~23 min (cerca de 1.950 palavras no ritmo de ~85 por minuto)
-Versão 1 (30/11/2026) · 16 slides · para validação da Profa. Carla Gamba · literatura conferida no PubMed e, quando indicado, no texto integral
+Projeto Cultura de Segurança · quinta, [DATA A CONFIRMAR], 11h11 · duração estimada: ~24 min (cerca de 2.050 palavras no ritmo de ~85 por minuto)
+Versão 1 (30/11/2026) · 17 slides · para validação da Profa. Carla Gamba · literatura conferida no PubMed e, quando indicado, no texto integral
 
 ## 0 · Olho no olho — câmera aberta, sem slide (00:00–02:20)
 
@@ -131,23 +131,33 @@ E aqui está o ponto central: a habilidade se perde. McCaw e colaboradores, em 2
 
 As diferenças entre os dispositivos são pequenas. O que decide o resgate é o treino da equipe com o dispositivo disponível.
 
-## 9 · Gasping: quando o resgate ventilatório dá lugar ao suporte de vida (15:40–16:50)
+## 9 · O gasping: o último sinal respiratório (15:40–17:30)
 
-[Slide 12 — Gasping: a respiração agônica]
+[Slide 12 — Da obstrução ao gasping]
 
-E há um padrão respiratório que encerra a fase do resgate ventilatório e inaugura a do suporte de vida: o gasping, a respiração agônica.
+Nesta série, ouvimos a via aérea em sequência. O ronco, o gorgolejo e o estridor indicam obstrução parcial. Quando a obstrução se completa, ou quando o estímulo respiratório central cessa, vem o silêncio. E o silêncio, sem resgate, conduz à hipoxemia, à hipercapnia, à bradicardia e à parada.
 
-São movimentos inspiratórios lentos, irregulares, por vezes ruidosos, gerados pelo tronco encefálico em hipóxia. Rea, em 2005, descreve o gasping em cerca de 40% das paradas cardíacas extra-hospitalares. E, justamente por parecer respiração, ele retarda o reconhecimento da parada.
+É nessa fase que surge o gasping, a respiração agônica: inspirações lentas, irregulares, isoladas, separadas por longos silêncios, geradas pelo tronco encefálico em hipóxia. Na asfixia experimental, Tomori e Javorka descreveram exatamente essa sequência: a apneia interrompida por gasps, com bradicardia e queda da pressão arterial.
 
-Perkins e colaboradores, em 2006, demonstraram que o ensino específico do gasping elevou de 43% para 75% o reconhecimento da parada cardíaca nesse padrão.
+Na criança, esse é o caminho mais frequente: Kitamura e colaboradores mostraram que 71% das paradas pediátricas extra-hospitalares têm causa não cardíaca.
 
 (pausa)
 
-As diretrizes de 2025 da American Heart Association são claras: o paciente que não responde e não respira, ou apenas apresenta gasping, está em parada cardiorrespiratória. A conduta é iniciar imediatamente a reanimação.
+[Slide 13 — Gasping: reconhecer para reanimar]
 
-## 10 · Suporte de vida: competência de toda a Odontologia (16:50–18:30)
+O gasping engana. Por parecer respiração, retarda o reconhecimento da parada. Eisenberg relata que, em 20% das paradas, a orientação de reanimação deixou de ser dada porque quem ligou descrevia sinais de vida, tipicamente uma respiração anormal. E Perkins e colaboradores mostraram que o ensino específico do gasping elevou de 43% para 75% o reconhecimento da parada.
 
-[Slide 13 — Suporte avançado de vida na Odontologia]
+E há uma janela. Bobrow e colaboradores, em 2008, registraram gasping em 39% das paradas atendidas pela central de despacho. A sobrevida até a alta foi de 28% entre os pacientes com gasping e de 8% entre os demais. E o gasping desaparece rapidamente com o tempo.
+
+As diretrizes de reanimação estabelecem: o paciente que não responde e não respira normalmente, ou apenas apresenta gasping, está em parada cardiorrespiratória. A conduta é iniciar imediatamente a reanimação.
+
+(pausa)
+
+O estetoscópio pré-traqueal escuta as fases anteriores, o ronco e o silêncio, quando ainda há tempo de reverter. Diante do gasping, a escuta cede lugar às mãos: compressões torácicas.
+
+## 10 · Suporte de vida: competência de toda a Odontologia (17:30–19:10)
+
+[Slide 14 — Suporte avançado de vida na Odontologia]
 
 Esse raciocínio é internacional.
 
@@ -159,9 +169,9 @@ O formato importa. Manton e colaboradores, em 2021, mostraram que residentes tre
 
 É exatamente essa a proposta do SAVO, o Suporte Avançado de Vida para a Odontologia: simulação de cenários da cadeira odontológica, com a equipe.
 
-## 11 · Quando a segurança deixa de ser uma escolha e se torna uma norma (18:30–20:50)
+## 11 · Quando a segurança deixa de ser uma escolha e se torna uma norma (19:10–21:30)
 
-[Slide 14 — Da escolha à norma]
+[Slide 15 — Da escolha à norma]
 
 Existe um fenômeno muito interessante na história da saúde pública: medidas que hoje consideramos indispensáveis foram recebidas, no início, com resistência.
 
@@ -177,9 +187,9 @@ A transformação costuma passar por quatro movimentos: confronto, resistência,
 
 James Reason, que estudou o erro humano, deixou uma lição central: a segurança depende de construir defesas que impeçam uma falha isolada de se transformar em dano.
 
-## 12 · O PSP como trilha (20:50–21:50)
+## 12 · O PSP como trilha (21:30–22:30)
 
-[Slide 15 — O PSP como trilha]
+[Slide 16 — O PSP como trilha]
 
 É exatamente isso que o Plano de Segurança do Paciente organiza: as defesas de que Reason fala.
 
@@ -187,9 +197,9 @@ Lo e colaboradores, em 2025, identificaram a falta de protocolo como a causa mai
 
 A RDC 1002/2025 estabelece o caminho. E a Resolução CFO 295/2026 confirma o destino: o cirurgião-dentista deverá estar apto a prevenir, reconhecer, manejar e resgatar.
 
-## 13 · Convite e nova premissa (21:50–23:10)
+## 13 · Convite e nova premissa (22:30–23:50)
 
-[Slide 16 — Caminhos e nova premissa]
+[Slide 17 — Caminhos e nova premissa]
 
 Esta aula encerra a série "Via aérea na rotina de toda a Odontologia". Reconhecemos o risco, avaliamos o paciente e organizamos a resposta.
 
@@ -223,7 +233,10 @@ Os links estão na descrição. Até a próxima aula.
 - Couper K et al. Resuscitation 2020. doi:10.1016/j.resuscitation.2020.09.007
 - Joffe AM et al. Anesthesiology 2010. doi:10.1097/ALN.0b013e3181ec6414
 - Kuwahara et al. Masui 2013. PMID 23772535
-- Rea TD. Curr Opin Crit Care 2005. doi:10.1097/01.ccx.0000162095.08148.64
+- Tomori Z, Javorka K. Bratisl Lek Listy 1990. PMID 2108787
+- Kitamura T et al. Lancet 2010. doi:10.1016/S0140-6736(10)60064-5
+- Eisenberg MS. Curr Opin Crit Care 2006. doi:10.1097/01.ccx.0000224862.48087.66
+- Bobrow BJ et al. Circulation 2008. doi:10.1161/CIRCULATIONAHA.108.799940
 - Perkins GD et al. Resuscitation 2006. doi:10.1016/j.resuscitation.2006.01.015
 - Kleinman ME et al. (AHA). Circulation 2025. doi:10.1161/CIR.0000000000001369
 - McCaw et al. Adv Simul 2023. doi:10.1186/s41077-023-00244-5
