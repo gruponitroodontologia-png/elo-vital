@@ -137,11 +137,13 @@ E a segurança se organiza em protocolo. Lo e colaboradores identificaram a falt
 
 ## 10 · Convite e nova premissa
 
-[Slide 14 — Caminhos e nova premissa]
+[Slide 14 — Via aérea: a base do SAV em Odontologia · teoria e prática]
 
 Esta aula encerra a série "Via aérea na rotina de toda a Odontologia".
 
-Para quem deseja aprofundar: o SAVO, Suporte Avançado de Vida para a Odontologia, com simulação na etapa presencial e turma de até 20 participantes. E a Imersão, em janeiro de 2027.
+Para quem deseja aprofundar, a via aérea é a base sobre a qual se apoia o suporte avançado de vida em Odontologia: sem ventilação eficaz, nenhuma outra etapa do resgate se sustenta. E esse domínio se constrói em duas dimensões inseparáveis. Na teoria, a anatomia, a fisiologia e o raciocínio clínico que antecipam a deterioração. Na prática, a habilidade psicomotora, que se perde sem treino: vimos com McCaw que o tempo até a ventilação de resgate se alonga em quatro meses, e Chan e colaboradores descreveram o decaimento da habilidade em seis meses. A teoria orienta a decisão; a prática automatiza o gesto.
+
+É esse o desenho do SAVO, Suporte Avançado de Vida para a Odontologia: fundamentação telepresencial ao vivo e etapa presencial com simulação, em turma de até 20 participantes, para que posicionamento, máscara facial e dispositivo supraglótico se consolidem em automaticidade. E a Imersão, em janeiro de 2027.
 
 Nenhum curso habilita, inclusive o nosso. O curso confere o certificado e a carga horária; a avaliação e a decisão competem ao Conselho.
 
@@ -174,6 +176,7 @@ Os links estão na descrição.
 - Joffe AM et al. Anesthesiology 2010. doi:10.1097/ALN.0b013e3181ec6414
 - Kuwahara et al. Masui 2013. PMID 23772535
 - McCaw et al. Adv Simul 2023. doi:10.1186/s41077-023-00244-5
+- Chan et al. PLOS Glob Public Health 2023. doi:10.1371/journal.pgph.0000705
 - Kitamura T et al. Lancet 2010. doi:10.1016/S0140-6736(10)60064-5
 - Perkins GD et al. Resuscitation 2006. doi:10.1016/j.resuscitation.2006.01.015
 - Bobrow BJ et al. Circulation 2008. doi:10.1161/CIRCULATIONAHA.108.799940
