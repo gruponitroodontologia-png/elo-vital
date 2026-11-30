@@ -1,7 +1,7 @@
 # TELEPROMPTER · Aula #13 — Prevenir, manejar e resgatar: a via aérea na rotina de toda a Odontologia
 
-Projeto Cultura de Segurança · quinta, [DATA A CONFIRMAR], 11h11 · duração estimada: ~22 min (cerca de 1.850 palavras no ritmo de ~85 por minuto)
-Versão 1 (30/11/2026) · 15 slides · para validação da Profa. Carla Gamba · literatura conferida no PubMed e, quando indicado, no texto integral
+Projeto Cultura de Segurança · quinta, [DATA A CONFIRMAR], 11h11 · duração estimada: ~23 min (cerca de 1.950 palavras no ritmo de ~85 por minuto)
+Versão 1 (30/11/2026) · 16 slides · para validação da Profa. Carla Gamba · literatura conferida no PubMed e, quando indicado, no texto integral
 
 ## 0 · Olho no olho — câmera aberta, sem slide (00:00–02:20)
 
@@ -131,9 +131,23 @@ E aqui está o ponto central: a habilidade se perde. McCaw e colaboradores, em 2
 
 As diferenças entre os dispositivos são pequenas. O que decide o resgate é o treino da equipe com o dispositivo disponível.
 
-## 9 · Suporte de vida: competência de toda a Odontologia (15:40–17:30)
+## 9 · Gasping: quando o resgate ventilatório dá lugar ao suporte de vida (15:40–16:50)
 
-[Slide 12 — Suporte avançado de vida na Odontologia]
+[Slide 12 — Gasping: a respiração agônica]
+
+E há um padrão respiratório que encerra a fase do resgate ventilatório e inaugura a do suporte de vida: o gasping, a respiração agônica.
+
+São movimentos inspiratórios lentos, irregulares, por vezes ruidosos, gerados pelo tronco encefálico em hipóxia. Rea, em 2005, descreve o gasping em cerca de 40% das paradas cardíacas extra-hospitalares. E, justamente por parecer respiração, ele retarda o reconhecimento da parada.
+
+Perkins e colaboradores, em 2006, demonstraram que o ensino específico do gasping elevou de 43% para 75% o reconhecimento da parada cardíaca nesse padrão.
+
+(pausa)
+
+As diretrizes de 2025 da American Heart Association são claras: o paciente que não responde e não respira, ou apenas apresenta gasping, está em parada cardiorrespiratória. A conduta é iniciar imediatamente a reanimação.
+
+## 10 · Suporte de vida: competência de toda a Odontologia (16:50–18:30)
+
+[Slide 13 — Suporte avançado de vida na Odontologia]
 
 Esse raciocínio é internacional.
 
@@ -145,9 +159,9 @@ O formato importa. Manton e colaboradores, em 2021, mostraram que residentes tre
 
 É exatamente essa a proposta do SAVO, o Suporte Avançado de Vida para a Odontologia: simulação de cenários da cadeira odontológica, com a equipe.
 
-## 10 · Quando a segurança deixa de ser uma escolha e se torna uma norma (17:30–20:00)
+## 11 · Quando a segurança deixa de ser uma escolha e se torna uma norma (18:30–20:50)
 
-[Slide 13 — Da escolha à norma]
+[Slide 14 — Da escolha à norma]
 
 Existe um fenômeno muito interessante na história da saúde pública: medidas que hoje consideramos indispensáveis foram recebidas, no início, com resistência.
 
@@ -163,9 +177,9 @@ A transformação costuma passar por quatro movimentos: confronto, resistência,
 
 James Reason, que estudou o erro humano, deixou uma lição central: a segurança depende de construir defesas que impeçam uma falha isolada de se transformar em dano.
 
-## 11 · O PSP como trilha (20:00–21:00)
+## 12 · O PSP como trilha (20:50–21:50)
 
-[Slide 14 — O PSP como trilha]
+[Slide 15 — O PSP como trilha]
 
 É exatamente isso que o Plano de Segurança do Paciente organiza: as defesas de que Reason fala.
 
@@ -173,9 +187,9 @@ Lo e colaboradores, em 2025, identificaram a falta de protocolo como a causa mai
 
 A RDC 1002/2025 estabelece o caminho. E a Resolução CFO 295/2026 confirma o destino: o cirurgião-dentista deverá estar apto a prevenir, reconhecer, manejar e resgatar.
 
-## 12 · Convite e nova premissa (21:00–22:20)
+## 13 · Convite e nova premissa (21:50–23:10)
 
-[Slide 15 — Caminhos e nova premissa]
+[Slide 16 — Caminhos e nova premissa]
 
 Esta aula encerra a série "Via aérea na rotina de toda a Odontologia". Reconhecemos o risco, avaliamos o paciente e organizamos a resposta.
 
@@ -209,6 +223,9 @@ Os links estão na descrição. Até a próxima aula.
 - Couper K et al. Resuscitation 2020. doi:10.1016/j.resuscitation.2020.09.007
 - Joffe AM et al. Anesthesiology 2010. doi:10.1097/ALN.0b013e3181ec6414
 - Kuwahara et al. Masui 2013. PMID 23772535
+- Rea TD. Curr Opin Crit Care 2005. doi:10.1097/01.ccx.0000162095.08148.64
+- Perkins GD et al. Resuscitation 2006. doi:10.1016/j.resuscitation.2006.01.015
+- Kleinman ME et al. (AHA). Circulation 2025. doi:10.1161/CIR.0000000000001369
 - McCaw et al. Adv Simul 2023. doi:10.1186/s41077-023-00244-5
 - Kim S. J Dent Anesth Pain Med 2026. doi:10.17245/jdapm.2026.26.189
 - Manton et al. Anesth Prog 2021. doi:10.2344/anpr-67-04-04
@@ -226,5 +243,6 @@ Os links estão na descrição. Até a próxima aula.
 - **Bloco 5 · Ye 2025:** adultos sedados em hospitais terciários na China (não especificamente Odontologia). Por isso a fala ressalva a cadeira odontológica.
 - **Bloco 6 · laringoespasmo e broncoespasmo:** só o reconhecimento e a direção do manejo; fármacos e sequência completa ficam para o SAVO.
 - **Bloco 8 · i-gel 14 s × 38 s:** estudo em manequim, com novatos (Kuwahara 2013). A escolha do modelo da maleta é decisão clínica sua.
-- **Bloco 10:** versão condensada do texto "Quando a segurança deixa de ser uma escolha e se torna uma norma" (arquivo 08); retirei a Lei Seca para caber no tempo. Se quiser a versão completa, a aula passa de 24 min.
+- **Bloco 9 · gasping:** acrescentado a pedido da Profa. Carla (30/11): marca a passagem do resgate ventilatório para o suporte de vida.
+- **Bloco 11:** versão condensada do texto "Quando a segurança deixa de ser uma escolha e se torna uma norma" (arquivo 08); retirei a Lei Seca para caber no tempo. Se quiser a versão completa, a aula passa de 24 min.
 - **Cricotireoidotomia:** fora do escopo, conforme decisão clínica; o resgate termina nos supraglóticos.
