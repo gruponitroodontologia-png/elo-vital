@@ -171,3 +171,13 @@ Esquemas prontos em `esquemas-crianca/` (E1 sagital, E2 laringe e Poiseuille, E3
 4. Epiglotite e o edema da epiglote.
 5. Gravação do gorgolejo em simulador.
 6. Autorização da ERS para os áudios de referência, se forem usados.
+
+## Gasping, sedação ambulatorial e faixas etárias (corte de 30/11/2026)
+
+Dossiê completo, com DOIs: `18-dossie-gasping-sedacao-faixas-etarias.md`. Pontos para o aprofundamento no SAVO:
+- Coté 2000: cerca de 80% dos incidentes de sedação pediátrica começam por evento respiratório; fora do hospital, parada como segundo evento em 53,6% × 14% no hospital.
+- Lee 2013: 44 mortes pediátricas ligadas a sedação ou anestesia odontológica (EUA, 1980–2011), metade entre 2 e 5 anos e metade em consultório.
+- Jastak e Peskin 1991: hipóxia por obstrução ou depressão respiratória como causa mais comum em consultório; extremos de idade.
+- Gasping: 55% das paradas presenciadas (Eisenberg 2006); sobrevida 28% × 8% (Bobrow 2008); metanálises de Zhao 2015 e Zhang 2018; retarda a RCP por leigos, 54,3% × 82,6% (Brinkrolf 2018).
+- Faixas etárias: lactente, gasping autorressuscitativo (Manole e Hickey 2006); criança, barreira ao reconhecimento (Kragh 2025); idoso, idade como fator independente de hipoxemia na sedação (Friedrich-Rust 2014).
+- Lacuna: não há estudo da incidência de gasping durante sedação odontológica.
