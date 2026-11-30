@@ -5,11 +5,13 @@ Versão 2 (30/11/2026), enxuta: cerca de 1.150 palavras. No ritmo real da Aula #
 
 ## 0 · Olho no olho — câmera aberta, sem slide
 
-Olá. Na Aula #11, demonstramos que o risco à via aérea existe em toda a Odontologia. Na Aula #12, avaliamos o paciente: ventilação, oxigenação e perfusão, os ruídos, a anatomia e a fisiologia do adulto e da criança.
+Olá. Esta é a última aula da série Via aérea na rotina de toda a Odontologia. Na Aula #11, reconhecemos que o risco à via aérea existe em toda a Odontologia. Na Aula #12, avaliamos o paciente: da anatomia à fisiologia, do adulto à criança, da ventilação, da oxigenação e da perfusão aos ruídos que a via aérea produz.
 
-Reconhecemos o risco. Hoje, completamos a sequência.
+Hoje, completamos a tríade da via aérea: prevenir, manejar e resgatar. Dos ruídos ao gasping.
 
-Existe um intervalo que nenhuma avaliação elimina: o momento em que, apesar de tudo, o evento adverso se instala. É nesse intervalo que se decide o desfecho.
+Estas três aulas pretenderam antecipar a profundidade que a nossa Certificação em SAVO, Suporte Avançado de Vida para a Odontologia, pretende alcançar: 32 horas, sendo 16 teóricas e 16 de simulação realística. E a via aérea ocupa pelo menos dois terços desse conteúdo.
+
+O percurso parte da alfabetização e chega ao letramento: da ausculta à significância de cada ruído para a Odontologia, com o manejo clínico específico de cada um, para prevenirmos as intercorrências. Entre esses sinais, um dos mais confundidos é o gasping: parece respiração e é parada.
 
 A pergunta desta aula é: reconhecido o risco, como prevenir a deterioração, manejar a via aérea e resgatar a ventilação?
 
