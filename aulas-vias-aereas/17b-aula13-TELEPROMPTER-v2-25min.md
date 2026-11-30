@@ -45,19 +45,31 @@ O monitor escuta. Quem reconhece e decide é a equipe treinada.
 
 Prevenir começa pela reserva. O lactente pré-oxigenado atinge 90% de saturação em cerca de 96 segundos de apneia; o adolescente, em 382. Patel e colaboradores.
 
+No adulto, a obesidade reduz a capacidade residual funcional e encurta a reserva. Jense e colaboradores registraram o tempo até 90% de saturação em apneia: 364 segundos no peso adequado, 247 no obeso e 163 no obeso mórbido.
+
 O oxigênio suplementar amplia essa reserva e, justamente por isso, retarda a queda da saturação. A hipoventilação pode progredir com o oxímetro ainda normal. Por isso, oxigênio exige escuta.
 
-[Slide 5 — Posicionamento]
+[Slide 5 — Posicionamento: criança, obeso e idoso]
 
-E a posição importa. Ye e colaboradores, no BMJ, em 2025, randomizaram 2.143 adultos sedados: hipoxemia de 5,4% no decúbito lateral, contra 15,0% no decúbito dorsal. Na criança pequena, o coxim sob os ombros preserva o alinhamento da via aérea.
+E a posição importa. Ye e colaboradores, no BMJ, em 2025, randomizaram 2.143 adultos sedados: hipoxemia de 5,4% no decúbito lateral, contra 15,0% no decúbito dorsal.
+
+Cada paciente pede o seu alinhamento. Na criança pequena, o coxim vai sob os ombros, e não sob a cabeça.
+
+No obeso, o apoio vai sob o tronco superior e a cabeça, em rampa, até que o meato acústico externo se alinhe horizontalmente com a fúrcula esternal. Collins e colaboradores. E a cabeceira elevada a 25 graus prolongou a reserva de 155 para 201 segundos. Dixon e colaboradores.
+
+No idoso, a amplitude de movimento cervical diminui com a idade, como mostraram Youdas e colaboradores. O apoio vai sob o occipício, respeitando a curvatura da coluna, sem hiperextensão forçada. Uma revisão de 2025 reuniu 54 casos de acidente vascular encefálico após hiperextensão cervical, 8 deles em atendimento odontológico. Mavrovounis e colaboradores.
 
 ## 5 · Manejar: o que cada ruído pede
 
-[Slide 6 — Ruído e conduta]
+[Slide 6 — Ruído e conduta: criança e idoso edêntulo]
 
 A cada ruído, uma conduta.
 
 O ronco pede reposicionamento: elevação do mento e anteriorização da mandíbula.
+
+E a obstrução tem particularidades em cada paciente. Na criança, a língua proporcionalmente volumosa e o occipício proeminente favorecem o colapso: na sedação em odontopediatria, Sago e colaboradores registraram a elevação da mandíbula em 10 de 15 crianças com cateter nasal convencional.
+
+No idoso edêntulo, a perda da dimensão vertical reduz o espaço retrofaríngeo. Bucca e colaboradores mostraram que, sem as próteses, o índice de apneia e hipopneia subiu de 11 para 17 eventos por hora. E Langeron e colaboradores identificaram a ausência de dentes entre os preditores independentes de ventilação difícil com máscara, ao lado da idade acima de 55 anos, do índice de massa corporal elevado, da barba e do ronco.
 
 O gorgolejo pede aspiração.
 
@@ -65,9 +77,17 @@ O estridor sinaliza uma laringe estreitada, como no laringoespasmo, que Rasheed 
 
 O sibilo sinaliza broncoespasmo. Estridor e sibilo exigem oxigênio, pressão positiva e medicação de emergência: manejo que aprofundamos no SAVO.
 
-[Slide 7 — Obstrução por corpo estranho]
+[Slide 7 — Obstrução por corpo estranho: adulto, criança, lactente]
 
-E a obstrução por corpo estranho, o segundo evento adverso odontológico mais frequente, segundo Lo e colaboradores. As diretrizes de 2025 da American Heart Association: na criança, 5 golpes nas costas alternados com 5 compressões abdominais; no lactente, 5 golpes nas costas alternados com 5 compressões torácicas. A remoção precoce por quem está presente multiplica por seis a chance de sobrevida com bom desfecho neurológico. Quem está presente, no consultório, somos nós.
+E a obstrução por corpo estranho, o segundo evento adverso odontológico mais frequente, segundo Lo e colaboradores.
+
+Se o paciente tosse com força, a obstrução é leve: estimulamos a tosse. Se não consegue falar, tossir ou respirar, a obstrução é grave.
+
+As diretrizes de 2025 da American Heart Association trouxeram uma mudança para o adulto: ciclos de 5 golpes nas costas alternados com 5 compressões abdominais, a manobra de Heimlich, começando pelos golpes. A mesma sequência vale para a criança. Na gestante em fase avançada, ou quando não conseguimos envolver o abdome, como no paciente obeso, as compressões passam a ser torácicas. No lactente, 5 golpes nas costas alternados com 5 compressões torácicas, nunca abdominais.
+
+Se o paciente perde a consciência, iniciamos a reanimação.
+
+A remoção precoce por quem está presente multiplica por seis a chance de sobrevida com bom desfecho neurológico. Couper e colaboradores. Quem está presente, no consultório, somos nós.
 
 ## 6 · Ventilar com máscara: tarefa de equipe
 
@@ -79,9 +99,11 @@ Duas mãos na máscara significam uma segunda pessoa no balão. Mais uma vez, o 
 
 ## 7 · Resgatar: os dispositivos supraglóticos
 
-[Slide 9 — Supraglóticos]
+[Slide 9 — Supraglóticos e o caminho da CFO 295/2026]
 
-Quando a máscara facial não ventila, o resgate passa pelo dispositivo supraglótico, conteúdo que a Resolução CFO 295/2026 inclui na formação para a habilitação em sedação. Em manequim, profissionais sem experiência ventilaram com o i-gel em 14 segundos, contra 38 com a máscara laríngea clássica.
+Quando a máscara facial não ventila, o resgate passa pelo dispositivo supraglótico. E a Resolução CFO 295/2026 traça esse caminho em três pontos. No artigo 15, estabelece que, em todos os níveis de sedação, o cirurgião-dentista mantenha formação e atualização periódica em Suporte Avançado de Vida para a Odontologia, ou equivalente. No artigo 34, inclui no conteúdo obrigatório do curso de Habilitação Básica o treinamento em SBV e em SAVO, ou equivalente, e o manejo de vias aéreas com dispositivos supraglóticos. E, nos artigos 39 e 55, exige para o registro a certificação em SBV e SAVO obtida nos últimos dois anos.
+
+Em manequim, profissionais sem experiência ventilaram com o i-gel em 14 segundos, contra 38 com a máscara laríngea clássica.
 
 E a habilidade se perde: sem treino, o tempo até a ventilação de resgate sobe de cerca de 57 para cerca de 90 segundos em quatro meses. McCaw e colaboradores.
 
@@ -136,7 +158,15 @@ Os links estão na descrição.
 - Patel R et al. Can J Anaesth 1994. doi:10.1007/BF03011582
 - Bastos D, Ceccon S. Manual Avançado de Via Aérea: adulto e pediátrico.
 - Ye et al. BMJ 2025. doi:10.1136/bmj-2025-084539
+- Jense HG et al. Anesth Analg 1991. doi:10.1213/00000539-199101000-00016
+- Collins JS et al. Obes Surg 2004. doi:10.1381/0960892042386869
+- Dixon BJ et al. Anesthesiology 2005. doi:10.1097/00000542-200506000-00009
+- Youdas JW et al. Phys Ther 1992. doi:10.1093/ptj/72.11.770
+- Mavrovounis G et al. Am J Emerg Med 2025. doi:10.1016/j.ajem.2025.02.016
 - Harless J, Ramaiah R, Bhananker SM. Int J Crit Illn Inj Sci 2014. doi:10.4103/2229-5151.128015
+- Sago T et al. J Oral Maxillofac Surg 2021. doi:10.1016/j.joms.2020.10.018
+- Bucca C et al. Respir Res 2006. doi:10.1186/1465-9921-7-8
+- Langeron O et al. Anesthesiology 2000. doi:10.1097/00000542-200005000-00009
 - Rasheed MA et al. Anaesth Crit Care Pain Med 2024. doi:10.1016/j.accpm.2024.101413
 - Lo et al. J Am Dent Assoc 2025. doi:10.1016/j.adaj.2025.07.017
 - Joyner BL et al. (AHA/AAP). Circulation 2025. doi:10.1161/CIR.0000000000001370

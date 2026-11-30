@@ -1,0 +1,93 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../esquemas-crianca/base.css">
+<style>
+.wrap{position:absolute;left:96px;top:100px;right:96px}
+.panels{position:absolute;left:96px;right:96px;top:300px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.p{background:#fff;border-radius:22px;padding:22px 26px 24px;box-shadow:0 10px 30px rgba(105,13,14,.07)}
+.p h3{font-size:30px;color:var(--wine);font-weight:800}
+.p .k{font-size:17px;letter-spacing:.14em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-top:2px}
+.p p{font-size:19px;line-height:1.38;margin-top:10px}
+.p .ref{font-size:16px;color:#7d7a8c;margin-top:8px}
+svg text{font-family:Poppins}
+</style></head><body>
+<div class="top">AULA #13 · PREVENIR</div>
+<div class="wrap">
+  <div class="kick" style="margin-top:14px">Posicionamento para o atendimento</div>
+  <h1>Cada paciente pede o seu alinhamento.</h1>
+</div>
+<div class="panels">
+  <!-- CRIANÇA -->
+  <div class="p">
+    <div class="k">Criança pequena</div><h3>Coxim sob os ombros</h3>
+    <svg width="100%" viewBox="0 0 520 300">
+      <rect x="10" y="232" width="500" height="14" rx="7" fill="#E4E3EE"/>
+      <!-- corpo -->
+      <path d="M220 196 C 260 186 380 186 470 196 C 485 200 485 222 470 226 C 380 232 260 232 222 226 Z" fill="#D9D7E8"/>
+      <!-- coxim sob os ombros -->
+      <rect x="214" y="216" width="92" height="20" rx="10" fill="#E0A93B"/>
+      <!-- pescoço e cabeça (occipício proeminente) -->
+      <path d="M214 200 L 226 222 L 176 222 L 182 202 Z" fill="#D9D7E8"/>
+      <circle cx="132" cy="196" r="54" fill="#D9D7E8"/>
+      <circle cx="96" cy="210" r="22" fill="#C9C6E3"/>
+      <!-- eixo da via aérea -->
+      <line x1="70" y1="178" x2="330" y2="178" stroke="#690D0E" stroke-width="3" stroke-dasharray="8 7"/>
+      <text x="300" y="168" font-size="17" fill="#690D0E" font-weight="700">eixo alinhado</text>
+      <text x="200" y="272" font-size="17" fill="#6E6A8E">coxim</text>
+      <text x="62" y="272" font-size="17" fill="#6E6A8E">occipício</text>
+    </svg>
+    <p>O occipício proeminente flexiona o pescoço em decúbito; o coxim sob os ombros, e não sob a cabeça, restabelece o alinhamento.</p>
+    <div class="ref">Harless et al., 2014</div>
+  </div>
+  <!-- OBESO -->
+  <div class="p">
+    <div class="k">Adulto obeso</div><h3>Rampa: meato ↔ fúrcula</h3>
+    <svg width="100%" viewBox="0 0 520 300">
+      <rect x="10" y="246" width="500" height="14" rx="7" fill="#E4E3EE"/>
+      <!-- rampa -->
+      <path d="M40 246 L 330 246 L 40 150 Z" fill="#E0A93B" opacity=".85"/>
+      <!-- tronco volumoso -->
+      <path d="M120 150 C 170 120 300 150 420 196 C 470 214 470 240 440 244 C 330 250 200 232 120 214 C 92 206 92 160 120 150 Z" fill="#D9D7E8"/>
+      <!-- pescoço e cabeça -->
+      <path d="M108 154 L 124 196 L 84 196 L 80 160 Z" fill="#D9D7E8"/>
+      <circle cx="70" cy="132" r="46" fill="#D9D7E8"/>
+      <!-- meato e fúrcula -->
+      <circle cx="64" cy="128" r="7" fill="#690D0E"/>
+      <circle cx="150" cy="128" r="7" fill="#690D0E"/>
+      <line x1="64" y1="128" x2="300" y2="128" stroke="#690D0E" stroke-width="3" stroke-dasharray="8 7"/>
+      <text x="170" y="118" font-size="17" fill="#690D0E" font-weight="700">linha horizontal</text>
+      <text x="20" y="80" font-size="16" fill="#6E6A8E">meato acústico</text>
+      <text x="138" y="160" font-size="16" fill="#6E6A8E">fúrcula</text>
+      <!-- ângulo 25° -->
+      <path d="M300 246 A 40 40 0 0 0 292 222" fill="none" stroke="#690D0E" stroke-width="3"/>
+      <text x="246" y="232" font-size="18" fill="#690D0E" font-weight="800">25°</text>
+    </svg>
+    <p>Apoio sob o tronco superior e a cabeça até alinhar o meato acústico externo à fúrcula esternal. Cabeceira a 25°: reserva de 155 para 201 s.</p>
+    <div class="ref">Collins et al., 2004 · Dixon et al., 2005 · Jense et al., 1991</div>
+  </div>
+  <!-- IDOSO -->
+  <div class="p">
+    <div class="k">Idoso</div><h3>Apoio occipital, sem hiperextensão</h3>
+    <svg width="100%" viewBox="0 0 520 300">
+      <rect x="10" y="246" width="500" height="14" rx="7" fill="#E4E3EE"/>
+      <!-- tronco com cifose -->
+      <path d="M150 196 C 190 168 300 176 450 214 C 480 222 480 244 450 246 C 330 250 220 244 160 236 C 132 230 128 206 150 196 Z" fill="#D9D7E8"/>
+      <!-- pescoço e cabeça em neutro, elevada pela cifose -->
+      <path d="M150 182 L 164 210 L 120 214 L 118 186 Z" fill="#D9D7E8"/>
+      <circle cx="96" cy="166" r="46" fill="#D9D7E8"/>
+      <!-- apoio occipital preenchendo o espaço -->
+      <path d="M44 246 L 44 206 C 60 200 110 200 126 214 L 140 246 Z" fill="#E0A93B" opacity=".9"/>
+      <!-- seta de hiperextensão barrada -->
+      <path d="M150 90 C 110 70 70 80 50 110" fill="none" stroke="#A50F12" stroke-width="5"/>
+      <path d="M50 110 L 46 92 M50 110 L 66 104" stroke="#A50F12" stroke-width="5" fill="none"/>
+      <line x1="70" y1="62" x2="140" y2="118" stroke="#A50F12" stroke-width="6"/>
+      <text x="160" y="96" font-size="17" fill="#A50F12" font-weight="700">hiperextensão forçada</text>
+      <text x="52" y="282" font-size="17" fill="#6E6A8E">apoio occipital</text>
+    </svg>
+    <p>A amplitude cervical diminui com a idade. Apoiar o occipício, respeitar a curvatura e evitar a hiperextensão: 8 de 54 casos de AVE após hiperextensão ocorreram em atendimento odontológico.</p>
+    <div class="ref">Youdas et al., 1992 · Mavrovounis et al., 2025</div>
+  </div>
+</div>
+<div class="refs">Decúbito lateral × dorsal em adultos sedados: hipoxemia de 5,4% × 15,0% (Ye et al., BMJ, 2025) · esquema ilustrativo, fora de escala</div>
+<div class="num">5</div>
+</body></html>
