@@ -119,6 +119,8 @@ Nesta série, ouvimos a via aérea em sequência: ronco, gorgolejo e estridor in
 
 [Slide 11 — Gasping: reconhecer para reanimar]
 
+*(No slide: animação esquemática do gasping, 29 s, sem som; `slides-aula13/m11-gasping-animacao.mp4`. [Abrir o vídeo no Drive](https://drive.google.com/file/d/1NexDYB_-NIPCx99ntstEm0S4OzaE1XcW/view))*
+
 O gasping engana: por parecer respiração, retarda o reconhecimento da parada. Perkins e colaboradores mostraram que o ensino específico elevou esse reconhecimento de 43% para 75%. E há uma janela: Bobrow e colaboradores registraram sobrevida de 28% entre os pacientes com gasping, contra 8% entre os demais.
 
 Paciente que não responde e não respira normalmente, ou apenas apresenta gasping, está em parada. A conduta é iniciar imediatamente a reanimação.
