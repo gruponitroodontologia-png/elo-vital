@@ -9,7 +9,9 @@ Olá. Esta é a última aula da série Via aérea na rotina de toda a Odontologi
 
 Hoje, completamos a tríade da via aérea: prevenir, manejar e resgatar. Dos ruídos ao gasping.
 
-Estas três aulas pretenderam antecipar a profundidade que a nossa Certificação em SAVO, Suporte Avançado de Vida para a Odontologia, pretende alcançar: 32 horas, sendo 16 teóricas e 16 de simulação realística. E a via aérea ocupa pelo menos dois terços desse conteúdo.
+Estas três aulas pretenderam antecipar a profundidade que a nossa Certificação em SAVO, Suporte Avançado de Vida para a Odontologia, pretende alcançar: 32 horas, sendo 16 teóricas e 16 de simulação realística. A via aérea ocupa pelo menos dois terços desse conteúdo, porque é a base sobre a qual se apoia todo o suporte avançado de vida: sem ventilação eficaz, nenhuma outra etapa do resgate se sustenta.
+
+A teoria orienta a decisão; a simulação realística automatiza o gesto. E a literatura mostra por que as duas caminham juntas: sem treino, o tempo até a ventilação de resgate se alonga de cerca de 57 para 90 segundos em apenas quatro meses. McCaw e colaboradores. Por isso, no SAVO, quem ensina é quem pratica o resgate: uma equipe multiprofissional, com vivência em sedação, emergências e terapia intensiva. E a Resolução CFO 295/2026 confirma esse caminho ao incluir o Suporte Avançado de Vida para a Odontologia, ou equivalente, e o manejo de vias aéreas com dispositivos supraglóticos na formação de quem realiza sedação.
 
 O percurso parte da alfabetização e chega ao letramento: da ausculta à significância de cada ruído para a Odontologia, com o manejo clínico específico de cada um, para prevenirmos as intercorrências. Entre esses sinais, um dos mais confundidos é o gasping: parece respiração e é parada.
 
