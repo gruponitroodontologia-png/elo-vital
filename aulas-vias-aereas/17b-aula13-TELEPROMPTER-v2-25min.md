@@ -1,0 +1,163 @@
+# TELEPROMPTER · Aula #13 — Prevenir, manejar e resgatar: a via aérea na rotina de toda a Odontologia
+
+Projeto Cultura de Segurança · quinta, [DATA A CONFIRMAR], 11h11 · alvo: 25 min
+Versão 2 (30/11/2026), enxuta: cerca de 1.150 palavras. No ritmo real da Aula #12 (2.064 palavras em 45 min, ~46 por minuto, com as explicações livres), isso corresponde a ~25 min. · 14 slides · para validação da Profa. Carla Gamba
+
+## 0 · Olho no olho — câmera aberta, sem slide
+
+Olá. Na Aula #11, demonstramos que o risco à via aérea existe em toda a Odontologia. Na Aula #12, avaliamos o paciente: ventilação, oxigenação e perfusão, os ruídos, a anatomia e a fisiologia do adulto e da criança.
+
+Reconhecemos o risco. Hoje, completamos a sequência.
+
+Existe um intervalo que nenhuma avaliação elimina: o momento em que, apesar de tudo, o evento adverso se instala. É nesse intervalo que se decide o desfecho.
+
+A pergunta desta aula é: reconhecido o risco, como prevenir a deterioração, manejar a via aérea e resgatar a ventilação?
+
+(pausa)
+
+E a resposta começa por uma afirmação que a literatura sustenta: o resgate é uma competência treinável.
+
+## 1 · Capa
+
+[Slide 1 — Capa]
+
+Aula #13 do Projeto Cultura de Segurança. Via aérea: prevenir, manejar e resgatar.
+
+## 2 · Apresentadora
+
+[Slide 2 — Apresentadora]
+
+Sou a Profa. Carla Gamba, cirurgiã-dentista, mestre, cofundadora do Grupo Nitro e membro fundadora da SOBRASO. São mais de 25 mil horas de sedação sentada no mocho, além das horas de ensino e mentoria. Sou sedacionista inclusiva. E acompanho você da alfabetização ao letramento em cultura de segurança na Odontologia.
+
+## 3 · Monitorizar: a escuta e o seu limite
+
+[Slide 3 — Estetoscópio pré-traqueal e vigilância]
+
+Fukayama e Yagiela afirmam que nenhum monitor da função respiratória se iguala ao estetoscópio pré-traqueal em custo-efetividade e em rapidez. Ele é o único que detecta rapidamente a obstrução parcial e as secreções.
+
+E apontam o seu limite: a vigilância de quem escuta. Cooper e Cullen interromperam em silêncio o som do estetoscópio, 320 vezes, durante anestesias. A equipe levou, em média, 34 segundos para perceber.
+
+O monitor escuta. Quem reconhece e decide é a equipe treinada.
+
+## 4 · Prevenir: reserva e posição
+
+[Slide 4 — Reserva de oxigênio]
+
+Prevenir começa pela reserva. O lactente pré-oxigenado atinge 90% de saturação em cerca de 96 segundos de apneia; o adolescente, em 382. Patel e colaboradores.
+
+O oxigênio suplementar amplia essa reserva e, justamente por isso, retarda a queda da saturação. A hipoventilação pode progredir com o oxímetro ainda normal. Por isso, oxigênio exige escuta.
+
+[Slide 5 — Posicionamento]
+
+E a posição importa. Ye e colaboradores, no BMJ, em 2025, randomizaram 2.143 adultos sedados: hipoxemia de 5,4% no decúbito lateral, contra 15,0% no decúbito dorsal. Na criança pequena, o coxim sob os ombros preserva o alinhamento da via aérea.
+
+## 5 · Manejar: o que cada ruído pede
+
+[Slide 6 — Ruído e conduta]
+
+A cada ruído, uma conduta.
+
+O ronco pede reposicionamento: elevação do mento e anteriorização da mandíbula.
+
+O gorgolejo pede aspiração.
+
+O estridor sinaliza uma laringe estreitada, como no laringoespasmo, que Rasheed e colaboradores descrevem como um fechamento sustentado da via aérea, potencialmente fatal.
+
+O sibilo sinaliza broncoespasmo. Estridor e sibilo exigem oxigênio, pressão positiva e medicação de emergência: manejo que aprofundamos no SAVO.
+
+[Slide 7 — Obstrução por corpo estranho]
+
+E a obstrução por corpo estranho, o segundo evento adverso odontológico mais frequente, segundo Lo e colaboradores. As diretrizes de 2025 da American Heart Association: na criança, 5 golpes nas costas alternados com 5 compressões abdominais; no lactente, 5 golpes nas costas alternados com 5 compressões torácicas. A remoção precoce por quem está presente multiplica por seis a chance de sobrevida com bom desfecho neurológico. Quem está presente, no consultório, somos nós.
+
+## 6 · Ventilar com máscara: tarefa de equipe
+
+[Slide 8 — Máscara com válvula e reservatório]
+
+Quando a ventilação espontânea falha, ventilamos. Joffe e colaboradores mostraram que a ventilação com máscara foi inadequada em 14% das tentativas com uma mão, contra 5% com as duas.
+
+Duas mãos na máscara significam uma segunda pessoa no balão. Mais uma vez, o primeiro recurso é humano.
+
+## 7 · Resgatar: os dispositivos supraglóticos
+
+[Slide 9 — Supraglóticos]
+
+Quando a máscara facial não ventila, o resgate passa pelo dispositivo supraglótico, conteúdo que a Resolução CFO 295/2026 inclui na formação para a habilitação em sedação. Em manequim, profissionais sem experiência ventilaram com o i-gel em 14 segundos, contra 38 com a máscara laríngea clássica.
+
+E a habilidade se perde: sem treino, o tempo até a ventilação de resgate sobe de cerca de 57 para cerca de 90 segundos em quatro meses. McCaw e colaboradores.
+
+O que decide o resgate é o treino da equipe com o dispositivo disponível.
+
+## 8 · O gasping: o último sinal respiratório
+
+[Slide 10 — Da obstrução ao gasping]
+
+Nesta série, ouvimos a via aérea em sequência: ronco, gorgolejo e estridor indicam obstrução parcial. Quando a obstrução se completa, ou o estímulo central cessa, vem o silêncio. E o silêncio, sem resgate, conduz à hipoxemia, à bradicardia e à parada.
+
+É nessa fase que surge o gasping, a respiração agônica: inspirações lentas, irregulares, isoladas, separadas por longos silêncios. Na criança, esse é o caminho mais frequente: 71% das paradas pediátricas extra-hospitalares têm causa não cardíaca. Kitamura e colaboradores.
+
+[Slide 11 — Gasping: reconhecer para reanimar]
+
+O gasping engana: por parecer respiração, retarda o reconhecimento da parada. Perkins e colaboradores mostraram que o ensino específico elevou esse reconhecimento de 43% para 75%. E há uma janela: Bobrow e colaboradores registraram sobrevida de 28% entre os pacientes com gasping, contra 8% entre os demais.
+
+Paciente que não responde e não respira normalmente, ou apenas apresenta gasping, está em parada. A conduta é iniciar imediatamente a reanimação.
+
+O estetoscópio escuta as fases anteriores, quando ainda há tempo de reverter. Diante do gasping, a escuta cede lugar às mãos.
+
+## 9 · Suporte de vida e a trilha do consultório
+
+[Slide 12 — Suporte avançado de vida na Odontologia]
+
+Na Coreia do Sul, 65,6% dos dentistas entrevistados relataram já ter vivido uma emergência médica no consultório. Foi a partir dessa realidade que se desenvolveu o Dental Advanced Life Support: um suporte avançado de vida específico para a Odontologia, baseado em simulação. Kim, 2026.
+
+[Slide 13 — O PSP como trilha]
+
+E a segurança se organiza em protocolo. Lo e colaboradores identificaram a falta de protocolo como a causa mais comum dos eventos adversos odontológicos. A RDC 1002/2025 estabelece o caminho, e a Resolução CFO 295/2026 confirma o destino: o cirurgião-dentista deverá estar apto a prevenir, reconhecer, manejar e resgatar.
+
+## 10 · Convite e nova premissa
+
+[Slide 14 — Caminhos e nova premissa]
+
+Esta aula encerra a série "Via aérea na rotina de toda a Odontologia".
+
+Para quem deseja aprofundar: o SAVO, Suporte Avançado de Vida para a Odontologia, com simulação na etapa presencial e turma de até 20 participantes. E a Imersão, em janeiro de 2027.
+
+Nenhum curso habilita, inclusive o nosso. O curso confere o certificado e a carga horária; a avaliação e a decisão competem ao Conselho.
+
+(pausa)
+
+A nova premissa: o resgate é uma competência treinável, e a cultura de segurança transforma o conhecimento individual em proteção para cada paciente que senta na nossa cadeira.
+
+Os links estão na descrição.
+
+## Referências desta aula (para a descrição do YouTube)
+
+- Fukayama H, Yagiela JA. Int Dent J 2006. doi:10.1111/j.1875-595x.2006.tb00081.x
+- Cooper JB, Cullen DJ. J Clin Monit 1990. doi:10.1007/BF02842486
+- Patel R et al. Can J Anaesth 1994. doi:10.1007/BF03011582
+- Bastos D, Ceccon S. Manual Avançado de Via Aérea: adulto e pediátrico.
+- Ye et al. BMJ 2025. doi:10.1136/bmj-2025-084539
+- Harless J, Ramaiah R, Bhananker SM. Int J Crit Illn Inj Sci 2014. doi:10.4103/2229-5151.128015
+- Rasheed MA et al. Anaesth Crit Care Pain Med 2024. doi:10.1016/j.accpm.2024.101413
+- Lo et al. J Am Dent Assoc 2025. doi:10.1016/j.adaj.2025.07.017
+- Joyner BL et al. (AHA/AAP). Circulation 2025. doi:10.1161/CIR.0000000000001370
+- Couper K et al. Resuscitation 2020. doi:10.1016/j.resuscitation.2020.09.007
+- Joffe AM et al. Anesthesiology 2010. doi:10.1097/ALN.0b013e3181ec6414
+- Kuwahara et al. Masui 2013. PMID 23772535
+- McCaw et al. Adv Simul 2023. doi:10.1186/s41077-023-00244-5
+- Kitamura T et al. Lancet 2010. doi:10.1016/S0140-6736(10)60064-5
+- Perkins GD et al. Resuscitation 2006. doi:10.1016/j.resuscitation.2006.01.015
+- Bobrow BJ et al. Circulation 2008. doi:10.1161/CIRCULATIONAHA.108.799940
+- Kleinman ME et al. (AHA). Circulation 2025. doi:10.1161/CIR.0000000000001369
+- Kim S. J Dent Anesth Pain Med 2026. doi:10.17245/jdapm.2026.26.189
+- ANVISA. RDC nº 1.002/2025.
+- Conselho Federal de Odontologia. Resolução CFO nº 295/2026.
+
+## O que saiu da versão 1 (e para onde vai)
+
+- **Custo-efetividade da monitorização** (fórmula de Fukayama): sai da fala; pode ficar só no slide 3 ou ir para o acervo do SAVO (módulo de Monitorização).
+- **Alto fluxo nasal** (Sago 2021): acervo do SAVO.
+- **Máscara: volumes de 6,8 × 8,6 mL/kg** (Joffe): fica só o dado de ventilação inadequada.
+- **Gasping: asfixia experimental (Tomori e Javorka), Eisenberg (20%) e Bobrow (39%)**: ficam no slide 10–11 como referência visual; a fala mantém Kitamura, Perkins e a sobrevida de Bobrow.
+- **DALS: detalhes do programa** (9 h, certificação de 2 anos, 578 participantes) e **Manton (100% × 0%)**: acervo do SAVO e peças de divulgação do SAVO.
+- **"Quando a segurança deixa de ser uma escolha e se torna uma norma"** (EPIs, Festinger, quatro movimentos, Reason): sai inteiro desta aula. Proposta: abrir a próxima série ou uma aula própria sobre a RDC 1002/2025 e o PSP, onde o texto completo, com a Lei Seca, cabe sem cortes.
+- **Zouaidi 2024 (checklists)**: acervo; o PSP fica com Lo 2025 e a frase da norma.
