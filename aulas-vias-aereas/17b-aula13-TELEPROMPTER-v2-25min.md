@@ -77,21 +77,11 @@ O estridor sinaliza uma laringe estreitada, como no laringoespasmo, que Rasheed 
 
 O sibilo sinaliza broncoespasmo. Estridor e sibilo exigem oxigênio, pressão positiva e medicação de emergência: manejo que aprofundamos no SAVO.
 
-[Slide 7 — Obstrução por corpo estranho: adulto, criança, lactente]
-
-E a obstrução por corpo estranho, o segundo evento adverso odontológico mais frequente, segundo Lo e colaboradores.
-
-Se o paciente tosse com força, a obstrução é leve: estimulamos a tosse. Se não consegue falar, tossir ou respirar, a obstrução é grave.
-
-As diretrizes de 2025 da American Heart Association trouxeram uma mudança para o adulto: ciclos de 5 golpes nas costas alternados com 5 compressões abdominais, a manobra de Heimlich, começando pelos golpes. A mesma sequência vale para a criança. Na gestante em fase avançada, ou quando não conseguimos envolver o abdome, como no paciente obeso, as compressões passam a ser torácicas. No lactente, 5 golpes nas costas alternados com 5 compressões torácicas, nunca abdominais.
-
-Se o paciente perde a consciência, iniciamos a reanimação.
-
-A remoção precoce por quem está presente multiplica por seis a chance de sobrevida com bom desfecho neurológico. Couper e colaboradores. Quem está presente, no consultório, somos nós.
+E a obstrução por corpo estranho, o segundo evento adverso odontológico mais frequente, segundo Lo e colaboradores: as manobras no adulto, na criança e no lactente são matéria de prática no SAVO.
 
 ## 6 · Ventilar com máscara: tarefa de equipe
 
-[Slide 8 — Máscara com válvula e reservatório]
+[Slide 7 — Máscara com válvula e reservatório]
 
 Quando a ventilação espontânea falha, ventilamos. Joffe e colaboradores mostraram que a ventilação com máscara foi inadequada em 14% das tentativas com uma mão, contra 5% com as duas.
 
@@ -99,7 +89,7 @@ Duas mãos na máscara significam uma segunda pessoa no balão. Mais uma vez, o 
 
 ## 7 · Resgatar: os dispositivos supraglóticos
 
-[Slide 9 — Supraglóticos e o caminho da CFO 295/2026]
+[Slide 8 — Supraglóticos e o caminho da CFO 295/2026]
 
 Quando a máscara facial não ventila, o resgate passa pelo dispositivo supraglótico. E a Resolução CFO 295/2026 traça esse caminho em três pontos. No artigo 15, estabelece que, em todos os níveis de sedação, o cirurgião-dentista mantenha formação e atualização periódica em Suporte Avançado de Vida para a Odontologia, ou equivalente. No artigo 34, inclui no conteúdo obrigatório do curso de Habilitação Básica o treinamento em SBV e em SAVO, ou equivalente, e o manejo de vias aéreas com dispositivos supraglóticos. E, nos artigos 39 e 55, exige para o registro a certificação em SBV e SAVO obtida nos últimos dois anos.
 
@@ -111,13 +101,13 @@ O que decide o resgate é o treino da equipe com o dispositivo disponível.
 
 ## 8 · O gasping: o último sinal respiratório
 
-[Slide 10 — Da obstrução ao gasping]
+[Slide 9 — Da obstrução ao gasping]
 
 Nesta série, ouvimos a via aérea em sequência: ronco, gorgolejo e estridor indicam obstrução parcial. Quando a obstrução se completa, ou o estímulo central cessa, vem o silêncio. E o silêncio, sem resgate, conduz à hipoxemia, à bradicardia e à parada.
 
 É nessa fase que surge o gasping, a respiração agônica: inspirações lentas, irregulares, isoladas, separadas por longos silêncios. Na criança, esse é o caminho mais frequente: 71% das paradas pediátricas extra-hospitalares têm causa não cardíaca. Kitamura e colaboradores.
 
-[Slide 11 — Gasping: reconhecer para reanimar]
+[Slide 10 — Gasping: reconhecer para reanimar]
 
 *(No slide: animação esquemática do gasping, 29 s, sem som; `slides-aula13/m11-gasping-animacao.mp4`. [Abrir o vídeo no Drive](https://drive.google.com/file/d/1NexDYB_-NIPCx99ntstEm0S4OzaE1XcW/view))*
 
@@ -129,17 +119,17 @@ O estetoscópio escuta as fases anteriores, quando ainda há tempo de reverter. 
 
 ## 9 · Suporte de vida e a trilha do consultório
 
-[Slide 12 — Suporte avançado de vida na Odontologia]
+[Slide 11 — Suporte avançado de vida na Odontologia]
 
 Na Coreia do Sul, 65,6% dos dentistas entrevistados relataram já ter vivido uma emergência médica no consultório. Foi a partir dessa realidade que se desenvolveu o Dental Advanced Life Support: um suporte avançado de vida específico para a Odontologia, baseado em simulação. Kim, 2026.
 
-[Slide 13 — O PSP como trilha]
+[Slide 12 — O PSP como trilha]
 
 E a segurança se organiza em protocolo. Lo e colaboradores identificaram a falta de protocolo como a causa mais comum dos eventos adversos odontológicos. A RDC 1002/2025 estabelece o caminho, e a Resolução CFO 295/2026 confirma o destino: o cirurgião-dentista deverá estar apto a prevenir, reconhecer, manejar e resgatar.
 
 ## 10 · Convite e nova premissa
 
-[Slide 14 — Via aérea: a base do SAV em Odontologia · teoria e prática]
+[Slide 13 — Via aérea: a base do SAV em Odontologia · teoria e prática]
 
 Esta aula encerra a série "Via aérea na rotina de toda a Odontologia".
 
@@ -173,8 +163,6 @@ Os links estão na descrição.
 - Langeron O et al. Anesthesiology 2000. doi:10.1097/00000542-200005000-00009
 - Rasheed MA et al. Anaesth Crit Care Pain Med 2024. doi:10.1016/j.accpm.2024.101413
 - Lo et al. J Am Dent Assoc 2025. doi:10.1016/j.adaj.2025.07.017
-- Joyner BL et al. (AHA/AAP). Circulation 2025. doi:10.1161/CIR.0000000000001370
-- Couper K et al. Resuscitation 2020. doi:10.1016/j.resuscitation.2020.09.007
 - Joffe AM et al. Anesthesiology 2010. doi:10.1097/ALN.0b013e3181ec6414
 - Kuwahara et al. Masui 2013. PMID 23772535
 - McCaw et al. Adv Simul 2023. doi:10.1186/s41077-023-00244-5

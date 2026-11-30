@@ -80,7 +80,7 @@ page('s06-ruido-conduta.html','AULA #13 · MANEJAR',6,'''
 </div>''','Sago T et al. J Oral Maxillofac Surg 2021 · Bucca C et al. 2006 · Langeron O et al. Anesthesiology 2000 · Rasheed MA et al. 2024 · esquemas ilustrativos, fora de escala')
 
 # 8 · MÁSCARA
-page('s08-mascara.html','AULA #13 · MANEJAR',8,'''
+page('s08-mascara.html','AULA #13 · MANEJAR',7,'''
 <div class="wrap"><div class="kick" style="margin-top:14px">Ventilação com máscara</div><h1>Duas mãos na máscara: uma segunda pessoa no balão.</h1></div>
 <img src="img/bvm.png" style="position:absolute;left:96px;top:330px;height:600px">
 <div style="position:absolute;left:880px;right:96px;top:340px">
@@ -93,7 +93,7 @@ page('s08-mascara.html','AULA #13 · MANEJAR',8,'''
 </div>''','Joffe AM et al. Anesthesiology 2010')
 
 # 9b · SUPRAGLÓTICOS
-page('s09b-supragloticos.html','AULA #13 · RESGATAR',"9b",'''
+page('s09b-supragloticos.html','AULA #13 · RESGATAR',"8b",'''
 <div class="wrap"><div class="kick" style="margin-top:14px">Dispositivos supraglóticos</div><h1>O resgate depende do treino com o dispositivo disponível.</h1></div>
 <div style="position:absolute;left:96px;right:96px;top:340px;display:grid;grid-template-columns:1fr 1fr;gap:34px">
  <div class="card"><div class="k">Em manequim, profissionais sem experiência · Kuwahara et al., 2013</div>
@@ -111,7 +111,7 @@ page('s09b-supragloticos.html','AULA #13 · RESGATAR',"9b",'''
 # 10 · DA OBSTRUÇÃO AO GASPING
 steps=[('Ruídos','ronco · gorgolejo · estridor','#A5A5D3'),('Silêncio','obstrução completa ou apneia','#8a7f9b'),('Hipoxemia','','#A50F12'),('Bradicardia','','#8a1a1c'),('Parada','','#690D0E'),('Gasping','respiração agônica','#3f0708')]
 ch=''.join(f'<div style="flex:1;background:{c};color:#fff;border-radius:20px;padding:26px 18px;text-align:center"><div style="font-size:30px;font-weight:800">{a}</div><div style="font-size:19px;margin-top:6px;opacity:.9">{b}</div></div>'+('<div style="font-size:44px;color:var(--gold);font-weight:800;align-self:center">›</div>' if i<5 else '') for i,(a,b,c) in enumerate(steps))
-page('s10-obstrucao-gasping.html','AULA #13 · RESGATAR',10,f'''
+page('s10-obstrucao-gasping.html','AULA #13 · RESGATAR',9,f'''
 <div class="wrap"><div class="kick" style="margin-top:14px">A sequência asfíxica</div><h1>Da obstrução ao gasping.</h1></div>
 <div style="position:absolute;left:96px;right:96px;top:340px;display:flex;gap:12px">{ch}</div>
 <div style="position:absolute;left:96px;right:96px;top:600px;display:grid;grid-template-columns:1fr 1.3fr;gap:34px">
@@ -120,7 +120,7 @@ page('s10-obstrucao-gasping.html','AULA #13 · RESGATAR',10,f'''
 </div>''','Kitamura T et al. Lancet 2010 · Tomori Z, Javorka K, 1990')
 
 # 12 · SAV NA ODONTOLOGIA
-page('s12-dals.html','AULA #13 · SUPORTE DE VIDA',12,'''
+page('s12-dals.html','AULA #13 · SUPORTE DE VIDA',11,'''
 <div class="wrap"><div class="kick" style="margin-top:14px">Dental Advanced Life Support · Coreia do Sul</div><h1>Suporte avançado de vida específico para a Odontologia.</h1></div>
 <div style="position:absolute;left:96px;right:96px;top:340px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px">
  <div class="card"><div class="big">65,6%</div><p>de 181 dentistas já viveram uma emergência médica no consultório.</p></div>
@@ -130,7 +130,7 @@ page('s12-dals.html','AULA #13 · SUPORTE DE VIDA',12,'''
 <div class="quote" style="position:absolute;left:96px;right:96px;top:760px">Da realidade clínica nasceu a formação: o resgate é uma competência treinável.</div>''','Kim S. J Dent Anesth Pain Med 2026')
 
 # 13 · PSP
-page('s13-psp.html','AULA #13 · CULTURA DE SEGURANÇA',13,'''
+page('s13-psp.html','AULA #13 · CULTURA DE SEGURANÇA',12,'''
 <div class="wrap"><div class="kick" style="margin-top:14px">Plano de Segurança do Paciente</div><h1>A segurança se organiza em protocolo.</h1></div>
 <div style="position:absolute;left:96px;right:96px;top:340px;display:grid;grid-template-columns:1fr 80px 1fr 80px 1fr;align-items:stretch">
  <div class="card"><div class="k">Lo et al., 2025</div><h3 style="margin-top:8px">Falta de protocolo</h3><p>causa mais comum dos eventos adversos odontológicos.</p></div>
@@ -142,7 +142,7 @@ page('s13-psp.html','AULA #13 · CULTURA DE SEGURANÇA',13,'''
 <div class="quote" style="position:absolute;left:96px;right:96px;top:720px">"O cirurgião-dentista deverá estar apto a prevenir, reconhecer, manejar e resgatar."<div style="font-size:22px;color:var(--mute);font-weight:500;margin-top:8px">CFO 295/2026, art. 11, § 1º</div></div>''','Lo et al. J Am Dent Assoc 2025 · ANVISA, RDC nº 1.002/2025 · CFO, Resolução nº 295/2026')
 
 # 14 · BASE DO SAV E NOVA PREMISSA
-page('s14-premissa.html','AULA #13 · CAMINHOS E NOVA PREMISSA',14,'''
+page('s14-premissa.html','AULA #13 · CAMINHOS E NOVA PREMISSA',13,'''
 <img src="img/perfil.png" style="position:absolute;right:-40px;top:0;height:1080px;opacity:.38">
 <div class="wrap" style="right:820px"><div class="kick" style="margin-top:14px;color:#C9C9E6">Via aérea: a base do suporte avançado de vida em Odontologia</div><h1 style="font-size:58px">Sem ventilação eficaz, nenhuma outra etapa do resgate se sustenta.</h1></div>
 <div style="position:absolute;left:96px;right:820px;top:470px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
