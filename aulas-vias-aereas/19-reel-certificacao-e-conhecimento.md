@@ -22,15 +22,16 @@ Nas Aulas #11, #12 e #13 do Projeto Cultura de Segurança, percorremos a via aé
 
 ---
 
-## Capa (versão de impacto, 01/12/2026)
-SUPORTE AVANÇADO DE VIDA PARA A ODONTOLOGIA · **SAVO** · **Via aérea** · pílula "Aulas gratuitas · #11 · #12 · #13". Arquivo: `Capa Reel - Certificacao e conhecimento.png`.
+## Capa (versão final, 01/12/2026)
+SUPORTE AVANÇADO DE VIDA PARA A ODONTOLOGIA · **SAVO** · "O fundamento do treinamento" · **Via aérea** · pílula "Aulas gratuitas no YouTube · #11 · #12 · #13". Arquivo: `Capa Reel - Certificacao e conhecimento.png`.
 
 ## Legenda do post (curta)
 
-Certificação se conquista. Competência se constrói: anatomia, fisiologia e farmacologia a serviço da prevenção, do manejo e do resgate.
+Certificação se conquista. Competência se constrói.
 
-Via aérea: três aulas gratuitas no YouTube (#11, #12 e #13). O aprofundamento está no SAVO: 32 h, sendo 16 de simulação realística.
+A via aérea é o fundamento do Suporte Avançado de Vida para a Odontologia: sem ventilação eficaz, nenhuma outra etapa do resgate se sustenta. Por isso ela ocupa pelo menos dois terços das 32 h do SAVO, com 16 h de simulação realística.
 
+▶ Três aulas gratuitas no YouTube (#11, #12 e #13): do reconhecimento do risco ao resgate.
 ▶ savo.gruponitro.com.br · link na bio
 Nenhum curso habilita, inclusive o nosso.
 
