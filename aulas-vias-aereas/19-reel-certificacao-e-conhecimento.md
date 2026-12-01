@@ -22,15 +22,16 @@ Nas Aulas #11, #12 e #13 do Projeto Cultura de Segurança, percorremos a via aé
 
 ---
 
-## Legenda do post
+## Capa (versão de impacto, 01/12/2026)
+SUPORTE AVANÇADO DE VIDA PARA A ODONTOLOGIA · **SAVO** · **Via aérea** · pílula "Aulas gratuitas · #11 · #12 · #13". Arquivo: `Capa Reel - Certificacao e conhecimento.png`.
 
-Comprovantes e certificações são parte do caminho. A profundidade em anatomia, fisiologia e farmacologia sustenta a prevenção, o manejo e o resgate de cada paciente: sob sedação, sob anestesia local ou sob os fármacos que prescrevemos no dia a dia.
+## Legenda do post (curta)
 
-A Lei Seca, os espaços exclusivos para fumantes e o cinto de segurança mostram como uma sociedade incorpora a segurança à sua cultura. A Odontologia vive agora essa oportunidade.
+Certificação se conquista. Competência se constrói: anatomia, fisiologia e farmacologia a serviço da prevenção, do manejo e do resgate.
 
-As Aulas #11, #12 e #13 do Projeto Cultura de Segurança, gratuitas no YouTube, antecipam o caminho. O aprofundamento está na Certificação em SAVO, Suporte Avançado de Vida para a Odontologia: 32 horas, sendo 16 teóricas e 16 de simulação realística, com a via aérea em pelo menos dois terços do conteúdo. Turma de até 20 colegas.
+Via aérea: três aulas gratuitas no YouTube (#11, #12 e #13). O aprofundamento está no SAVO: 32 h, sendo 16 de simulação realística.
 
-▶ savo.gruponitro.com.br · WhatsApp (21) 93500-3307
-Nenhum curso habilita, inclusive o nosso: o curso confere certificado e carga horária; a decisão compete ao Conselho.
+▶ savo.gruponitro.com.br · link na bio
+Nenhum curso habilita, inclusive o nosso.
 
-#CulturaDeSegurança #SegurançaDoPaciente #Odontologia #SedaçãoEmOdontologia #SuporteDeVida #SAVO
+#SAVO #ViaAérea #CulturaDeSegurança #Odontologia #SegurançaDoPaciente
