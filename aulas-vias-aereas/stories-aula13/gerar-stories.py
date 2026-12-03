@@ -32,7 +32,7 @@ h1 em{font-style:normal;color:#B9B6E3}
 </style></head><body>'''
 TR='<svg class="trace" height="110" viewBox="0 0 700 110" preserveAspectRatio="none"><path d="M0 70 L60 70 L75 30 L90 95 L105 55 L150 70 L165 35 L180 92 L195 60 L250 70 L380 70 L392 18 L408 70 L540 70 L552 22 L568 70 L700 70" stroke="#C9C6F0" stroke-width="4" fill="none" opacity=".85"/></svg>'
 def page(n,inner,ref=''):
-    h=HEAD+f'<div class="top"><span>AULA #13 · HOJE, 11H11</span><span>{n}/10</span></div><div class="col">{inner}</div>'
+    h=HEAD+f'<div class="top"><span>SAVO · AULA #13 HOJE, 11H11</span><span>{n}/10</span></div><div class="col">{inner}</div>'
     if ref: h+=f'<div class="ref">{ref}</div>'
     h+='<div class="ft"><span>Profa. Carla Gamba, MSc</span><span>Grupo Nitro</span></div></body></html>'
     open(os.path.join(D,f's{n:02d}.html'),'w',encoding='utf8').write(h)
@@ -46,22 +46,24 @@ page(2,'''<div class="k">Enquete</div><h1>Paciente sedado faz inspirações <em>
 page(3,'''<div class="k">Resposta</div><h1>Gasping: <em>parece respiração</em> e é parada.</h1>
 <div class="p">Respiração agônica em <b>55%</b> das paradas presenciadas.</div>
 <div class="p">Quem não responde e não respira normalmente, ou só tem gasping, está em parada: <b>iniciar a reanimação.</b></div>''','Eisenberg MS, Curr Opin Crit Care 2006 · AHA 2025')
-page(4,'''<div class="k">O gasping retarda a reanimação</div><h1>Quem iniciou a RCP?</h1>
-<div class="cards"><div class="card"><div class="n">82,6%</div><div class="t">diante da apneia</div></div><div class="card" style="background:#8A0E12"><div class="n">54,3%</div><div class="t">diante do gasping</div></div></div>''','Brinkrolf et al., Resuscitation 2018')
-page(5,'''<div class="k">A sequência asfíxica</div><h1>Da obstrução ao gasping.</h1>
-<div class="chain"><div class="ch" style="background:#5c5a8a">Ruídos · ronco, gorgolejo, estridor</div><div class="ch" style="background:#4a4670">Silêncio</div><div class="ch" style="background:#A50F12">Hipoxemia</div><div class="ch" style="background:#8a1a1c">Bradicardia</div><div class="ch" style="background:#690D0E">Parada</div><div class="ch" style="background:#3f0708">Gasping</div></div>''','Tomori e Javorka, 1990 · Kitamura et al., Lancet 2010')
-page(6,'''<div class="k">Sedação fora do hospital</div><h1>Começa pela respiração.</h1>
-<div class="p">Em cerca de <b>80%</b> dos incidentes de sedação em crianças, o primeiro evento foi respiratório.</div>
-<div class="cards"><div class="card" style="background:#8A0E12"><div class="n">53,6%</div><div class="t">parada como 2º evento fora do hospital</div></div><div class="card"><div class="n">14%</div><div class="t">no hospital</div></div></div>''','Coté et al., Pediatrics 2000')
-page(7,'''<div class="k">Reconhecer a tempo</div><h1>O estetoscópio pré-traqueal escuta <em>as fases anteriores</em>.</h1>
-<img src="pretraq.png" style="height:640px;margin:-20px 0 -40px -40px">
-<div class="p">Diante do gasping, a escuta cede lugar às mãos.</div>''','Fukayama e Yagiela, Int Dent J 2006')
-page(8,'''<div class="k">A tríade da via aérea</div><h1>Prevenir.<br>Manejar.<br><em>Resgatar.</em></h1>
-<div class="p">"O cirurgião-dentista deverá estar apto a prevenir, reconhecer, manejar e resgatar."</div>''','Resolução CFO 295/2026, art. 11, § 1º')
-page(9,'''<div class="k">Suporte Avançado de Vida para a Odontologia</div><div class="big">SAV<span style="color:#B9B6E3">O</span></div>
-<div class="p">A via aérea é o <b>fundamento do treinamento</b>: pelo menos dois terços das 32 h.</div>
-<div class="p"><b>16 h de simulação realística</b> · turma de até 20 colegas.</div>
-<div class="pill" style="font-size:40px">savo.gruponitro.com.br</div>''','Nenhum curso habilita, inclusive o nosso.')
-page(10,f'''<h1 style="font-size:120px">Hoje,<br><em>11h11.</em></h1>
-<div class="p">Aula #13 · Prevenir, manejar e resgatar. Dos ruídos ao gasping, no adulto e na criança.</div>{TR}
-<div style="display:flex;gap:34px;align-items:center"><div class="ph"><img src="carla-gamba.jpg"></div><div class="pill" style="white-space:nowrap;font-size:42px">YouTube · link na bio</div></div>''')
+page(4,"""<div class="k">Reconhecer se treina</div><h1>O ensino específico eleva o reconhecimento do gasping.</h1>
+<div class="cards"><div class="card"><div class="n">43%</div><div class="t">antes do treino</div></div><div class="card" style="background:#8A0E12"><div class="n">75%</div><div class="t">depois do treino</div></div></div>
+<div class="p">Reconhecer o gasping é parte do treinamento do <b>SAVO</b>.</div>""",'Perkins et al., Resuscitation 2006')
+page(5,"""<div class="k">A habilidade se perde</div><h1>Sem treino, o resgate <em>demora mais</em>.</h1>
+<div class="cards"><div class="card"><div class="n">~57 s</div><div class="t">tempo até a ventilação de resgate após o treino</div></div><div class="card" style="background:#8A0E12"><div class="n">~90 s</div><div class="t">4 meses depois</div></div></div>
+<div class="p">A teoria orienta a decisão; a <b>simulação realística</b> automatiza o gesto.</div>""",'McCaw et al., Adv Simul 2023')
+page(6,"""<div class="k">Suporte Avançado de Vida para a Odontologia</div><div class="big">SAV<span style="color:#B9B6E3">O</span></div>
+<div class="cards"><div class="card"><div class="n">32 h</div><div class="t">16 teóricas, ao vivo</div></div><div class="card" style="background:#8A0E12"><div class="n">16 h</div><div class="t">de simulação realística</div></div></div>
+<div class="p">A via aérea é o <b>fundamento do treinamento</b>: pelo menos dois terços do conteúdo.</div>""")
+page(7,"""<div class="k">Do risco ao resgate</div><h1>No SAVO, a via aérea completa.</h1>
+<div class="chain"><div class="ch" style="background:#4a4670">Anatomia e fisiologia</div><div class="ch" style="background:#5c5a8a">Ausculta e ruídos</div><div class="ch" style="background:#A50F12">Posicionamento e máscara</div><div class="ch" style="background:#8a1a1c">Dispositivos supraglóticos</div><div class="ch" style="background:#690D0E">Gasping e reanimação</div></div>""")
+page(8,"""<div class="k">Resolução CFO 295/2026</div><h1>A norma <em>confirma</em> o caminho.</h1>
+<div class="p"><b>Art. 15, § 2º:</b> formação e atualização em Suporte Avançado de Vida para a Odontologia, ou equivalente, para todos os níveis de sedação.</div>
+<div class="p"><b>Art. 34:</b> SBV, SAVO e manejo de vias aéreas com dispositivos supraglóticos na Habilitação Básica.</div>""",'Exigência para quem realiza sedação · nenhum curso habilita, inclusive o nosso')
+page(9,"""<div class="k">Quem ensina é quem pratica o resgate</div><h1>Turma de <em>até 20 colegas</em>.</h1>
+<div class="p">Equipe multiprofissional com vivência em sedação, emergências e terapia intensiva.</div>
+<div class="pill" style="font-size:44px">savo.gruponitro.com.br</div>
+<div class="p">WhatsApp <b>(21) 93500-3307</b></div>""")
+page(10,f"""<h1 style="font-size:110px">Hoje, <em>11h11</em>:<br>a Aula #13.</h1>
+<div class="p">O caminho gratuito começa no YouTube. O aprofundamento está no <b>SAVO</b>.</div>{TR}
+<div style="display:flex;gap:34px;align-items:center"><div class="ph"><img src="carla-gamba.jpg"></div><div class="pill" style="white-space:nowrap;font-size:42px">SAVO · link na bio</div></div>""")
