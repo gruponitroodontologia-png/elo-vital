@@ -39,7 +39,7 @@ def page(n,inner,ref=''):
 page(1,f'''<h1 style="font-size:150px">GASPING:</h1>
 <div style="display:flex;flex-direction:column;gap:18px;align-items:flex-start"><span class="red" style="background:#6E0F19">o silêncio,</span><span class="red" style="background:#8A0E12">a falha,</span><span class="red" style="font-size:88px">a parada</span></div>
 <div style="font-size:56px;font-weight:800;letter-spacing:.2em;color:#B9B6E3;margin-top:10px">VIA AÉREA</div>{TR}
-<div style="display:flex;gap:34px;align-items:center;margin-top:20px"><div class="ph"><img src="carla-gamba.jpg"></div><div><div style="font-size:48px;font-weight:800">Já no ar</div><div class="pill" style="margin-top:12px">YouTube · link na bio</div></div></div>''')
+<div style="display:flex;gap:34px;align-items:center;margin-top:20px"><div class="ph"><img src="carla-gamba.jpg"></div><div><div style="font-size:48px;font-weight:800">Já no ar</div><div class="pill" style="margin-top:12px;white-space:nowrap">no YouTube</div></div></div>''')
 page(2,'''<div class="k">Enquete</div><h1>Paciente sedado faz inspirações <em>lentas, isoladas e irregulares</em>.</h1>
 <div class="p">O que está acontecendo?</div>
 <div class="poll"><div class="opt">Ele ainda respira</div><div class="opt">Está em parada</div></div>''')
