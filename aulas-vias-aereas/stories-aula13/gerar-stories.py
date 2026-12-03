@@ -32,14 +32,14 @@ h1 em{font-style:normal;color:#B9B6E3}
 </style></head><body>'''
 TR='<svg class="trace" height="110" viewBox="0 0 700 110" preserveAspectRatio="none"><path d="M0 70 L60 70 L75 30 L90 95 L105 55 L150 70 L165 35 L180 92 L195 60 L250 70 L380 70 L392 18 L408 70 L540 70 L552 22 L568 70 L700 70" stroke="#C9C6F0" stroke-width="4" fill="none" opacity=".85"/></svg>'
 def page(n,inner,ref=''):
-    h=HEAD+f'<div class="top"><span>SAVO · AULA #13 HOJE, 11H11</span><span>{n}/10</span></div><div class="col">{inner}</div>'
+    h=HEAD+f'<div class="top"><span>SAVO · AULA #13 NO AR</span><span>{n}/10</span></div><div class="col">{inner}</div>'
     if ref: h+=f'<div class="ref">{ref}</div>'
     h+='<div class="ft"><span>Profa. Carla Gamba, MSc</span><span>Grupo Nitro</span></div></body></html>'
     open(os.path.join(D,f's{n:02d}.html'),'w',encoding='utf8').write(h)
 page(1,f'''<h1 style="font-size:150px">GASPING:</h1>
 <div style="display:flex;flex-direction:column;gap:18px;align-items:flex-start"><span class="red" style="background:#6E0F19">o silêncio,</span><span class="red" style="background:#8A0E12">a falha,</span><span class="red" style="font-size:88px">a parada</span></div>
 <div style="font-size:56px;font-weight:800;letter-spacing:.2em;color:#B9B6E3;margin-top:10px">VIA AÉREA</div>{TR}
-<div style="display:flex;gap:34px;align-items:center;margin-top:20px"><div class="ph"><img src="carla-gamba.jpg"></div><div><div style="font-size:48px;font-weight:800">Hoje</div><div class="pill" style="margin-top:12px">11h11 · YouTube</div></div></div>''')
+<div style="display:flex;gap:34px;align-items:center;margin-top:20px"><div class="ph"><img src="carla-gamba.jpg"></div><div><div style="font-size:48px;font-weight:800">Já no ar</div><div class="pill" style="margin-top:12px">YouTube · link na bio</div></div></div>''')
 page(2,'''<div class="k">Enquete</div><h1>Paciente sedado faz inspirações <em>lentas, isoladas e irregulares</em>.</h1>
 <div class="p">O que está acontecendo?</div>
 <div class="poll"><div class="opt">Ele ainda respira</div><div class="opt">Está em parada</div></div>''')
@@ -64,6 +64,6 @@ page(9,"""<div class="k">Quem ensina é quem pratica o resgate</div><h1>Turma de
 <div class="p">Equipe multiprofissional com vivência em sedação, emergências e terapia intensiva.</div>
 <div class="pill" style="font-size:44px">savo.gruponitro.com.br</div>
 <div class="p">WhatsApp <b>(21) 93500-3307</b></div>""")
-page(10,f"""<h1 style="font-size:110px">Hoje, <em>11h11</em>:<br>a Aula #13.</h1>
+page(10,f"""<h1 style="font-size:110px">Já no ar:<br><em>a Aula #13.</em></h1>
 <div class="p">O caminho gratuito começa no YouTube. O aprofundamento está no <b>SAVO</b>.</div>{TR}
 <div style="display:flex;gap:34px;align-items:center"><div class="ph"><img src="carla-gamba.jpg"></div><div class="pill" style="white-space:nowrap;font-size:42px">SAVO · link na bio</div></div>""")
