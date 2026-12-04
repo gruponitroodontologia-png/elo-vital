@@ -95,6 +95,12 @@
 - "**Nenhum curso habilita; quem decide é o Conselho**" é regra da **Trilha
   295 / Habilitação em Sedação** — NÃO cabe ao SAVO/SBV (que são certificados
   próprios). Nunca prometer habilitação.
+- **Frase-âncora da campanha SAVO (aprovada pela Carla, 04/12/2026):**
+  *"Muitos colegas acham que se trata apenas de documentação. Não é. A
+  odontologia mudou de patamar e passou a pedir estrutura e competência."*
+  Complemento: *"A RDC 1002/2025 estabelece a estrutura. A CFO 295/2026
+  confirma a competência."* Usar "documentação" (nunca "papelada" ou
+  "auditoria", que soam como fiscalização) e sempre com "apenas"/"só".
 - Existe a skill **headlines-nitro** (regras de marca/regulatórias da Carla):
   usar para headlines/títulos/chamadas. Sem emoji; local só "Rio de Janeiro";
   registro técnico, sonoro, sem gíria.
