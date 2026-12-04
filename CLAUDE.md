@@ -95,6 +95,9 @@
 - "**Nenhum curso habilita; quem decide é o Conselho**" é regra da **Trilha
   295 / Habilitação em Sedação** — NÃO cabe ao SAVO/SBV (que são certificados
   próprios). Nunca prometer habilitação.
+  Em peças do SAVO/SBV **não** colocar rodapé "o registro da habilitação é
+  decidido pelo Conselho" (a Carla vetou em 04/12/2026: isso vale para
+  Habilitação Básica/Avançada, não para Suporte Básico/Avançado de Vida).
 - **Frase-âncora da campanha SAVO (aprovada pela Carla, 04/12/2026):**
   *"Muitos colegas acham que se trata apenas de documentação. Não é. A
   odontologia mudou de patamar e passou a pedir estrutura e competência."*
