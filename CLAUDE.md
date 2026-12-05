@@ -146,6 +146,20 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
 - Formatos gravados pela Carla são **talking-head** (sem encaixar outras
   imagens); citações entram como **legenda**, não precisam ser faladas.
 
+## Stories 10X — aprendizados das métricas (semana 02–04/12/2026)
+- Interações devem pedir **opinião clínica sobre o caso, nunca autoavaliação**
+  ("Sei o que fazer / Preciso revisar" teve 0 votos de 20 — o colega não se
+  expõe, sabendo que a Carla vê quem votou). Quiz > barra de emoji.
+- Link para YouTube no meio da sequência teve 0 toques: usar palavra-chave por
+  DM ("Envie AULA por mensagem") + trecho curto da aula.
+- Publicar **às 12h30 em ponto** (ou agendar): publicações às 13h30–14h30
+  coincidiram com queda de alcance (Carla 76 → 40 → 24).
+- Telas de impacto (cores alternadas, uma ideia por tela) retêm bem; tela densa
+  (quadro comparativo) é onde mais se perde gente. Vídeo: odontologia nos 3
+  primeiros segundos.
+- Visualizadores que chegam ao fim recebem Direct individual da Carla (nome,
+  sem citar a enquete), depois passagem ao Fabrício.
+
 ## Pendências / próximos passos
 - **Definir e divulgar as datas telepresenciais** da turma de jan/2027.
 - Comunicado de adiamento (5-6/12 → 22-23/01) já redigido; sem promessa de
