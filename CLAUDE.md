@@ -46,6 +46,12 @@
   02 Fundamentação Jurídica (Carla Gamba e Danielle Coelho) · 03 Avaliação
   Clínica e Populações Especiais (Carla e Danielle) · 04 Farmacologia e
   Resposta à Emergência (Carla Gamba) · Etapa Presencial.
+- **Corpo docente (cards de stories, confirmados pela Carla em 05/12/2026):**
+  Profa. Carla Gamba — Cirurgiã-dentista · **Mestre em Saúde Coletiva**
+  (no SAVO: inclui estetoscópio pré-traqueal); Profa. Sandra Chicharo —
+  Enfermeira · Mestre e doutora; Prof. Alex Duarte — Enfermeiro · Mestre em
+  Enfermagem (EEAN/UFRJ); Profa. Danielle Coelho — Cirurgiã-dentista · Mestre
+  em Periodontia. **Anatomia e fisiologia da via aérea: todos os professores.**
 - **Preço:** 1º lote R$ 2.970 à vista · **12× R$ 307** · lotes R$ 2.970 /
   3.170 / 3.370, mudam a cada 20 dias.
 - **Checkout (Kiwify):** https://pay.kiwify.com.br/sttjYOY
