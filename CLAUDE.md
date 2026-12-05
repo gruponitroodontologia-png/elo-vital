@@ -46,6 +46,12 @@
   02 Fundamentação Jurídica (Carla Gamba e Danielle Coelho) · 03 Avaliação
   Clínica e Populações Especiais (Carla e Danielle) · 04 Farmacologia e
   Resposta à Emergência (Carla Gamba) · Etapa Presencial.
+- **Corpo docente (cards de stories, confirmados pela Carla em 05/12/2026):**
+  Profa. Carla Gamba — Cirurgiã-dentista · **Mestre em Saúde Coletiva**
+  (no SAVO: inclui estetoscópio pré-traqueal); Profa. Sandra Chicharo —
+  Enfermeira · Mestre e doutora; Prof. Alex Duarte — Enfermeiro · Mestre em
+  Enfermagem (EEAN/UFRJ); Profa. Danielle Coelho — Cirurgiã-dentista · Mestre
+  em Periodontia. **Anatomia e fisiologia da via aérea: todos os professores.**
 - **Preço:** 1º lote R$ 2.970 à vista · **12× R$ 307** · lotes R$ 2.970 /
   3.170 / 3.370, mudam a cada 20 dias.
 - **Checkout (Kiwify):** https://pay.kiwify.com.br/sttjYOY
@@ -95,6 +101,15 @@
 - "**Nenhum curso habilita; quem decide é o Conselho**" é regra da **Trilha
   295 / Habilitação em Sedação** — NÃO cabe ao SAVO/SBV (que são certificados
   próprios). Nunca prometer habilitação.
+  Em peças do SAVO/SBV **não** colocar rodapé "o registro da habilitação é
+  decidido pelo Conselho" (a Carla vetou em 04/12/2026: isso vale para
+  Habilitação Básica/Avançada, não para Suporte Básico/Avançado de Vida).
+- **Frase-âncora da campanha SAVO (aprovada pela Carla, 04/12/2026):**
+  *"Muitos colegas acham que se trata apenas de documentação. Não é. A
+  odontologia mudou de patamar e passou a pedir estrutura e competência."*
+  Complemento: *"A RDC 1002/2025 estabelece a estrutura. A CFO 295/2026
+  confirma a competência."* Usar "documentação" (nunca "papelada" ou
+  "auditoria", que soam como fiscalização) e sempre com "apenas"/"só".
 - Existe a skill **headlines-nitro** (regras de marca/regulatórias da Carla):
   usar para headlines/títulos/chamadas. Sem emoji; local só "Rio de Janeiro";
   registro técnico, sonoro, sem gíria.
@@ -136,6 +151,20 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
 - Gancho do lançamento: **"60 segundos"** (cena de emergência) + prazo da CFO.
 - Formatos gravados pela Carla são **talking-head** (sem encaixar outras
   imagens); citações entram como **legenda**, não precisam ser faladas.
+
+## Stories 10X — aprendizados das métricas (semana 02–04/12/2026)
+- Interações devem pedir **opinião clínica sobre o caso, nunca autoavaliação**
+  ("Sei o que fazer / Preciso revisar" teve 0 votos de 20 — o colega não se
+  expõe, sabendo que a Carla vê quem votou). Quiz > barra de emoji.
+- Link para YouTube no meio da sequência teve 0 toques: usar palavra-chave por
+  DM ("Envie AULA por mensagem") + trecho curto da aula.
+- Publicar **às 12h30 em ponto** (ou agendar): publicações às 13h30–14h30
+  coincidiram com queda de alcance (Carla 76 → 40 → 24).
+- Telas de impacto (cores alternadas, uma ideia por tela) retêm bem; tela densa
+  (quadro comparativo) é onde mais se perde gente. Vídeo: odontologia nos 3
+  primeiros segundos.
+- Visualizadores que chegam ao fim recebem Direct individual da Carla (nome,
+  sem citar a enquete), depois passagem ao Fabrício.
 
 ## Pendências / próximos passos
 - **Definir e divulgar as datas telepresenciais** da turma de jan/2027.
