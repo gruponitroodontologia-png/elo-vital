@@ -139,6 +139,15 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   página, pauta quente CFO 295 + RDC 1002, tabela de acompanhamento.
   Cortes de maior alcance: Sondar 184 mil (história da odontologia) e 26 mil
   (anestesia médica × sedação). Odontologia sem Medo descartado (sem entrevistas).
+- **Live gratuita Habilitação** (seg 21/12, 19h30, sujeita a **mínimo de 15
+  inscritos até 18/12**; com menos, respostas individuais + episódio do
+  podcast). Inscrição: HABILITAÇÃO no WhatsApp (21) 93500-3307 (TRILHA é a
+  palavra da Trilha 295). Base: Guia de Preenchimento do Requerimento e do
+  Anexo I – Memorial Descritivo (7 passos, PDF já na comunidade, 300+
+  pessoas). Podcast da casa: **Gruponitroodonto** (desde ago/2021); convite
+  vai no episódio open.spotify.com/episode/5bnqozUqWBaZbUrk6BsWCt (o "Comece
+  por aqui" está desatualizado, não usar). Lembretes na agenda: 10/12, 16/12,
+  18/12, 21/12.
 - **Mastermind pessoal** (`odisseia/mastermind.md`): 7 conselheiros (Rodolfo
   Paiva, Gamba Jr, Ana Jacqueline, Alessandra Camargo, Luciana Seves, Lucia
   Sperb, Danielle Coelho; perfis revisados em 03/11: Rodolfo = engenharia de
@@ -155,8 +164,11 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   dossiê original tem números errados: usar só a versão conferida.
 
 ## Pendências / próximos passos
-- Confirmar a **data-limite exata + artigo** do prazo da CFO (hoje usamos
-  "janeiro de 2027" como informado pela Carla).
+- ~~Confirmar a data-limite exata do prazo da CFO~~ **Confirmado (guia da
+  Carla):** requerimento de habilitação por experiência até **27/01/2027**,
+  180 dias da publicação no DOU (arts. 40 e 59 da CFO 295/2026). A tutela de
+  06/08/2026 suspende só a sedação profunda; Básica e Avançada seguem valendo.
+  A Básica é pré-requisito da Avançada (arts. 43, 44, II, e 55).
 - Alinhar **títulos do corpo docente** da página com o Guia (ex.: Profª Dra.
   Carla Gamba + Board/Loyola; Luiz Alberto — Mestre em Saúde Coletiva; etc.).
 - Checar discrepância do checkout: página anuncia 12× R$ 307; Kiwify calculava
