@@ -6,8 +6,8 @@
 > (https://claude.ai/artifact/3jtXzsaKEUKo9jF98u3vm4). Resumo do que mudou:
 > - **7 conselheiros** (confirmado pela Carla em 12/12): Gamba Jr, Rodolfo
 >   Paiva, Luciana Seves, Lúcia Sperb, Maria Cristina Rezende, Fernanda Duran e
->   Fabiola Serra (Fernanda: TI, mora em Portugal, criou e vende o
->   próprio programa; Fabiola: Piauí, empresária da odontologia com sedação).
+>   Fabiola Serra (Fernanda: TI, mora em Portugal, olhar de inovação e
+>   oportunidade, tratar com sutileza; Fabiola: Piauí, empresária da odontologia com sedação).
 >   Cadeiras do Conselheiro: uma garantida para cada um
 >   (fev–ago, nessa ordem); set, out e nov em rodízio, definido em 16/06.
 > - **12 encontros em 2027**, terceira quarta-feira do mês, 20h–21h, online;
