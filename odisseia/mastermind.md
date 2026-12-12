@@ -18,6 +18,9 @@
 >   em **sáb 12/12**, respostas até 15/12, conferência na qua 16/12.
 > - **Presente para quem aceitar:** o livro *O desaparecimento dos rituais*, de
 >   Byung-Chul Han (Kindle), com a frase "por que você".
+> - **Convites enviados em 12/12/2026, entre 17h36 e 17h39, por WhatsApp,**
+>   aos 7 (versão "Fim de ano é tempo de rito"). Respostas até 15/12;
+>   leitura na qua 16/12.
 > - A reunião de seg 14/12 e o desenho abaixo (7 pessoas, carta no Google
 >   Docs) ficaram **superados**. O texto abaixo fica como histórico.
 
