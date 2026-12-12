@@ -148,16 +148,18 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   vai no episódio open.spotify.com/episode/5bnqozUqWBaZbUrk6BsWCt (o "Comece
   por aqui" está desatualizado, não usar). Lembretes na agenda: 10/12, 16/12,
   18/12, 21/12.
-- **Mastermind pessoal** (`odisseia/mastermind.md`): 7 conselheiros (Rodolfo
-  Paiva, Gamba Jr, Ana Jacqueline, Alessandra Camargo, Luciana Seves, Lucia
-  Sperb, Danielle Coelho; perfis revisados em 03/11: Rodolfo = engenharia de
-  produção, olhar ousado e otimista; Gamba Jr = irmão da Carla, design;
-  Luciana = educadora, comunicação em saúde, não é dentista); 6 encontros mensais (dez/26–mai/27), todos juntos;
-  convites enviados na lua nova, **seg 09/11**; **1ª reunião seg 14/12, 20h**
-  (Meet meet.google.com/yac-fheu-zyx). Carta-convite no Google Docs (id
-  `10o6P5KlZdkxBNTHkTYGNIFchbUz89Q-tox8ReQyDe_8`). Lembretes já na Google
-  Agenda (09/11, 11/11, 13/11, 16/11, 07/12, 11/12). A Carla prefere Google
-  Docs a arquivos .md para ler e copiar. Viagem a Orlando 17–28/11.
+- **Mastermind 2027** (atualizado em 12/12/2026; vale o Claude Docs
+  "Mastermind 2027 — agenda e início", https://claude.ai/artifact/MPTkE31jyVwhWFku2eyBXp,
+  ligado ao "Plano Odisseia — Ano 1 unificado",
+  https://claude.ai/artifact/3jtXzsaKEUKo9jF98u3vm4): **5 conselheiros**
+  (Gamba Jr = irmão, design; Rodolfo Paiva = engenharia de produção; Luciana
+  Seves = educadora, comunicação em saúde; Maria Cristina Rezende; Lúcia
+  Sperb = SUS). Terceira quarta do mês, 20h–21h, online; **1º encontro qua
+  20/01/2027**. Convite pelo Google Forms "Mastermind" (8 seções), enviado
+  12/12, respostas até 15/12. Presente: *O desaparecimento dos rituais*
+  (Byung-Chul Han). `odisseia/mastermind.md` guarda o histórico (desenho
+  antigo de 7 pessoas e reunião de 14/12, superados). A Carla prefere
+  Google Docs/Claude Docs a .md para ler e copiar.
 - **Permanecer no Cuidado** (método de longevidade clínica da mulher
   cirurgiã-dentista 50+; pasta no Drive). Revisão e proposta de integração ao
   Odisseia em `odisseia/permanecer-no-cuidado/` (revisão, manifesto e keynote revisados). A tabela de referências do

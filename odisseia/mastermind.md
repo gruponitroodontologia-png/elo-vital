@@ -1,5 +1,21 @@
 # Mastermind pessoal da Carla
 
+> **Atualização de 12/12/2026 — vale o documento "Mastermind 2027 — agenda e
+> início"** (Claude Docs: https://claude.ai/artifact/MPTkE31jyVwhWFku2eyBXp),
+> ligado ao "Plano Odisseia — Ano 1 unificado"
+> (https://claude.ai/artifact/3jtXzsaKEUKo9jF98u3vm4). Resumo do que mudou:
+> - **5 conselheiros:** Gamba Jr, Rodolfo Paiva, Luciana Seves, Maria Cristina
+>   Rezende e Lúcia Sperb.
+> - **12 encontros em 2027**, terceira quarta-feira do mês, 20h–21h, online;
+>   **1º encontro qua 20/01** (em abril, qua 14/04). Encerramento qua 15/12/2027.
+> - **Convite por Google Forms** ("Mastermind", no Drive), em 8 seções com
+>   filtros de disponibilidade, interesse e vontade; link enviado por WhatsApp
+>   em **sáb 12/12**, respostas até 15/12, conferência na qua 16/12.
+> - **Presente para quem aceitar:** o livro *O desaparecimento dos rituais*, de
+>   Byung-Chul Han (Kindle), com a frase "por que você".
+> - A reunião de seg 14/12 e o desenho abaixo (7 pessoas, carta no Google
+>   Docs) ficaram **superados**. O texto abaixo fica como histórico.
+
 > Conselho de pares de fora do Nitro que se reúne uma vez por mês, por uma
 > hora, para desafiar e apoiar o Plano Odisseia. Não executa tarefas: quem
 > executa é a equipe. Seção 7.1 do plano. Composição definida em 03/11/2026.
