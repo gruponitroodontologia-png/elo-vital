@@ -151,10 +151,11 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
 - **Mastermind 2027** (atualizado em 12/12/2026; vale o Claude Docs
   "Mastermind 2027 — agenda e início", https://claude.ai/artifact/MPTkE31jyVwhWFku2eyBXp,
   ligado ao "Plano Odisseia — Ano 1 unificado",
-  https://claude.ai/artifact/3jtXzsaKEUKo9jF98u3vm4): **5 conselheiros**
-  (Gamba Jr = irmão, design; Rodolfo Paiva = engenharia de produção; Luciana
-  Seves = educadora, comunicação em saúde; Maria Cristina Rezende; Lúcia
-  Sperb = SUS). Terceira quarta do mês, 20h–21h, online; **1º encontro qua
+  https://claude.ai/artifact/3jtXzsaKEUKo9jF98u3vm4): **7 conselheiros**
+  (confirmado em 12/12: Gamba Jr = irmão, design; Rodolfo Paiva = engenharia
+  de produção; Luciana Seves = educadora, comunicação em saúde; Lúcia Sperb =
+  SUS; Maria Cristina Rezende; Fernanda Duran; Fabiola Serra). Uma Cadeira do
+  Conselheiro garantida para cada um (fev–ago); set–nov em rodízio. Terceira quarta do mês, 20h–21h, online; **1º encontro qua
   20/01/2027**. Convite pelo Google Forms "Mastermind" (8 seções), enviado
   12/12, respostas até 15/12. Presente: *O desaparecimento dos rituais*
   (Byung-Chul Han). `odisseia/mastermind.md` guarda o histórico (desenho

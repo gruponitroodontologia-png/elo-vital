@@ -4,8 +4,10 @@
 > início"** (Claude Docs: https://claude.ai/artifact/MPTkE31jyVwhWFku2eyBXp),
 > ligado ao "Plano Odisseia — Ano 1 unificado"
 > (https://claude.ai/artifact/3jtXzsaKEUKo9jF98u3vm4). Resumo do que mudou:
-> - **5 conselheiros:** Gamba Jr, Rodolfo Paiva, Luciana Seves, Maria Cristina
->   Rezende e Lúcia Sperb.
+> - **7 conselheiros** (confirmado pela Carla em 12/12): Gamba Jr, Rodolfo
+>   Paiva, Luciana Seves, Lúcia Sperb, Maria Cristina Rezende, Fernanda Duran e
+>   Fabiola Serra. Cadeiras do Conselheiro: uma garantida para cada um
+>   (fev–ago, nessa ordem); set, out e nov em rodízio, definido em 16/06.
 > - **12 encontros em 2027**, terceira quarta-feira do mês, 20h–21h, online;
 >   **1º encontro qua 20/01** (em abril, qua 14/04). Encerramento qua 15/12/2027.
 > - **Convite por Google Forms** ("Mastermind", no Drive), em 8 seções com
