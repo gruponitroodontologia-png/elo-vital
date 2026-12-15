@@ -56,8 +56,14 @@
   3.170 / 3.370, mudam a cada 20 dias.
 - **Checkout (Kiwify):** https://pay.kiwify.com.br/sttjYOY
 - **WhatsApp:** (21) 93500-3307 (botão flutuante "Fale conosco" + FAQ).
-- **Prazo da CFO** usado no lançamento: **janeiro de 2027** (habilitação em
-  sedação).
+- **Prazo da CFO (atualizado 15/12/2026):** a **Resolução CFO-SEC-310, de
+  14/12/2026** (*ad referendum* do Plenário, em vigor na publicação) prorrogou
+  até **5 de julho de 2027** o requerimento de Habilitação Básica e Avançada
+  **por experiência profissional** (arts. 40 e 59 da 295; o prazo original era
+  **27/01/2027**, 180 dias da publicação no DOU de 31/07/2026). Art. 2º: pela
+  via da experiência, a **Avançada independe de prévio registro na Básica**
+  (arts. 43 e 44, II e III, não se aplicam). A página do SAVO não cita o prazo
+  (conferido em 15/12); o Guia do requerimento precisa ser atualizado.
 - Decisão clínica: **cricotireoidotomia / via aérea cirúrgica REMOVIDA** de
   toda a página (fora do escopo do CD). Via aérea termina em **dispositivos
   supraglóticos** (resgate ventilatório).
@@ -97,7 +103,10 @@
   em peça pública antes de publicação oficial — a Carla integra a comissão do
   CFO. Reassegurar por ângulo factual (dar entrada na documentação + taxa
   inicia o processo na regional; o preparo é preservado), nunca por promessa
-  de prazo.
+  de prazo. Prorrogação **já publicada** (Res. CFO-SEC-310/2026, até
+  05/07/2027) pode ser citada, sempre com a fonte e a nota *ad referendum*.
+- "A Básica é pré-requisito da Avançada" vale **só para a via de formação**
+  (art. 43); pela via da experiência, não (Res. 310, art. 2º).
 - "**Nenhum curso habilita; quem decide é o Conselho**" é regra da **Trilha
   295 / Habilitação em Sedação** — NÃO cabe ao SAVO/SBV (que são certificados
   próprios). Nunca prometer habilitação.
@@ -170,8 +179,9 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
 - **Definir e divulgar as datas telepresenciais** da turma de jan/2027.
 - Comunicado de adiamento (5-6/12 → 22-23/01) já redigido; sem promessa de
   prazo do CFO.
-- Confirmar a **data-limite exata + artigo** do prazo da CFO (hoje usamos
-  "janeiro de 2027" como informado pela Carla).
+- Prazo da CFO resolvido: 27/01/2027 (arts. 40 e 59), prorrogado para
+  05/07/2027 pela Res. CFO-SEC-310/2026. Atualizar o Guia do requerimento
+  (lista de alterações entregue em 15/12/2026; aguardando validação da Carla).
 - Alinhar **títulos do corpo docente** da página com o Guia (ex.: Profª Dra.
   Carla Gamba + Board/Loyola; Luiz Alberto — Mestre em Saúde Coletiva; etc.).
 - Checar discrepância do checkout: página anuncia 12× R$ 307; Kiwify calculava
