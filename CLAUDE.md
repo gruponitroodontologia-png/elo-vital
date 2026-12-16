@@ -144,7 +144,10 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   Podcast da casa: **Gruponitroodonto** (desde ago/2021); episódio-convite
   open.spotify.com/episode/5bnqozUqWBaZbUrk6BsWCt (o "Comece por aqui" está
   desatualizado, não usar). Guia de Preenchimento (7 passos) fixado na
-  comunidade (300+ pessoas).
+  comunidade (300+ pessoas). PodSondar: proposta de episódio curto gravado
+  por eles no CIOSP, **28 a 30/01/2027** (pauta "O consultório", RDC 1002).
+  Mensagens de fim de ano (envio ter 22/12) ficam no Claude Docs "Mastermind
+  2027 — agenda e início", seção "Fim de ano 2026".
 - **SOBRASO:** a Carla **integra a diretoria até abril/2027** e é **presidente
   eleita para o biênio 2027–2028**. Usar "presidente eleita"; não "preside".
 - **Mastermind 2027** (atualizado em 12/12/2026; vale o Claude Docs
@@ -166,9 +169,9 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   dossiê original tem números errados: usar só a versão conferida.
 
 ## Pendências / próximos passos
-- **Prazo da CFO PRORROGADO em 15/12/2026 por mais 180 dias** (informado
-  pela Carla; confirmar número da resolução e a nova data exata antes de
-  usar). Rever todo material que usa "janeiro de 2027"/"27/01/2027" como
+- **Prazo da CFO PRORROGADO por mais 180 dias pela Resolução CFO 310, de
+  14/12/2026.** Contando 180 dias a partir de 27/01/2027, a nova data seria
+  ~26/07/2027: confirmar a data exata no texto da Resolução antes de usar. Rever todo material que usa "janeiro de 2027"/"27/01/2027" como
   escassez, a começar pela página do SAVO (escassez só real).
 - Prazo original: requerimento de habilitação por experiência até **27/01/2027**,
   180 dias da publicação no DOU (arts. 40 e 59 da CFO 295/2026). A tutela de
