@@ -174,14 +174,18 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   dossiê original tem números errados: usar só a versão conferida.
 
 ## Pendências / próximos passos
-- **Prazo da CFO PRORROGADO por mais 180 dias pela Resolução CFO 310, de
-  14/12/2026.** Contando 180 dias a partir de 27/01/2027, a nova data seria
-  ~26/07/2027: confirmar a data exata no texto da Resolução antes de usar. Rever todo material que usa "janeiro de 2027"/"27/01/2027" como
-  escassez, a começar pela página do SAVO (escassez só real).
-- Prazo original: requerimento de habilitação por experiência até **27/01/2027**,
-  180 dias da publicação no DOU (arts. 40 e 59 da CFO 295/2026). A tutela de
-  06/08/2026 suspende só a sedação profunda; Básica e Avançada seguem valendo.
-  A Básica é pré-requisito da Avançada (arts. 43, 44, II, e 55).
+- **Resolução CFO-SEC-310, de 14/12/2026** (ad referendum do Plenário; lida na
+  fonte pela conversa "Stories 10x"): **prazo do requerimento por experiência
+  prorrogado até 05/07/2027** (arts. 40 e 59 da 295); e, **pela via da
+  experiência, a Avançada não depende da Básica prévia**. Pela via de
+  formação, a Básica continua pré-requisito. Citar sempre com a fonte e a
+  nota ad referendum. Link oficial:
+  https://sistemas.cfo.org.br/visualizar/atos/RESOLU%C3%87%C3%83O/SEC/2026/310/
+  A página do SAVO não cita o prazo da CFO (conferido em 15/12). O Guia do
+  requerimento (PDF de 11/12) ainda cita 27/01/2027: lista de alterações
+  está na conversa "Stories 10x".
+- Prazo original (substituído): 27/01/2027, 180 dias da publicação da 295 no
+  DOU (31/07/2026). A tutela de 06/08/2026 suspende só a sedação profunda.
 - Alinhar **títulos do corpo docente** da página com o Guia (ex.: Profª Dra.
   Carla Gamba + Board/Loyola; Luiz Alberto — Mestre em Saúde Coletiva; etc.).
 - Checar discrepância do checkout: página anuncia 12× R$ 307; Kiwify calculava
