@@ -168,7 +168,7 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   de produção; Luciana Seves = educadora, comunicação em saúde; Lúcia Sperb =
   SUS; Maria Cristina Rezende; Fernanda Duran = TI, mora em Portugal, olhar de inovação e oportunidade (tratar com sutileza); Fabiola Serra = Piauí, empresária próspera da odontologia com sedação). Uma Cadeira do
   Conselheiro garantida para cada um (fev–ago); set–nov em rodízio. Terceira quarta do mês, 20h–21h, online; **1º encontro qua
-  20/01/2027**. Convite pelo Google Forms "Mastermind" (8 seções), enviado
+  20/01/2027** (série na Google Agenda, jan–nov, Meet meet.google.com/gch-rdci-tud). Convite pelo Google Forms "Mastermind" (8 seções), enviado
   12/12, respostas até 15/12. Presente: *O desaparecimento dos rituais*
   (Byung-Chul Han). `odisseia/mastermind.md` guarda o histórico (desenho
   antigo de 7 pessoas e reunião de 14/12, superados). A Carla prefere
