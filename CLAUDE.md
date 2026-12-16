@@ -151,8 +151,9 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   desatualizado, não usar). Guia de Preenchimento (7 passos) fixado na
   comunidade (300+ pessoas). PodSondar: proposta de episódio curto gravado
   por eles no CIOSP, **28 a 30/01/2027** (pauta "O consultório", RDC 1002).
-  Programação (16/12): 17/12 comentário da Carla no Entre Nós + envio ao
-  PodSondar; media kit até 06/01; **07/01 (lua nova)** envios ao Voz da
+  Programação (16/12): **feito em 16/12** — mensagem pessoal da Carla ao
+  Entre Nós (direct) e ao PodSondar (pessoal, sem pedir gravação; texto
+  final no doc); media kit até 06/01; **07/01 (lua nova)** envios ao Voz da
   Inclusão, Autismo sem Culpa e Entre Nós (05/01 a Carla atende no Rio);
   14/01 retomada. Lembretes na Google Agenda. **12 e 13/01: Carla em
   Brasília (Comissão do CFO), quase sem atividade: não agendar nada com ela.**
