@@ -154,7 +154,8 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   Programação (16/12): 17/12 comentário da Carla no Entre Nós + envio ao
   PodSondar; media kit até 06/01; **07/01 (lua nova)** envios ao Voz da
   Inclusão, Autismo sem Culpa e Entre Nós (05/01 a Carla atende no Rio);
-  14/01 retomada. Lembretes na Google Agenda.
+  14/01 retomada. Lembretes na Google Agenda. **12 e 13/01: Carla em
+  Brasília (Comissão do CFO), quase sem atividade: não agendar nada com ela.**
   Mensagens de fim de ano (envio ter 22/12) ficam no Claude Docs "Mastermind
   2027 — agenda e início", seção "Fim de ano 2026".
 - **SOBRASO:** a Carla **integra a diretoria até abril/2027** e é **presidente
