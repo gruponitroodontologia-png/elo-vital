@@ -151,6 +151,10 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   desatualizado, não usar). Guia de Preenchimento (7 passos) fixado na
   comunidade (300+ pessoas). PodSondar: proposta de episódio curto gravado
   por eles no CIOSP, **28 a 30/01/2027** (pauta "O consultório", RDC 1002).
+  Programação (16/12): 17/12 comentário da Carla no Entre Nós + envio ao
+  PodSondar; media kit até 06/01; **07/01 (lua nova)** envios ao Voz da
+  Inclusão, Autismo sem Culpa e Entre Nós (05/01 a Carla atende no Rio);
+  14/01 retomada. Lembretes na Google Agenda.
   Mensagens de fim de ano (envio ter 22/12) ficam no Claude Docs "Mastermind
   2027 — agenda e início", seção "Fim de ano 2026".
 - **SOBRASO:** a Carla **integra a diretoria até abril/2027** e é **presidente
