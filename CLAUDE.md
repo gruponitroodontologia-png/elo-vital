@@ -139,6 +139,11 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   página, pauta quente CFO 295 + RDC 1002, tabela de acompanhamento.
   Cortes de maior alcance: Sondar 184 mil (história da odontologia) e 26 mil
   (anestesia médica × sedação). Odontologia sem Medo descartado (sem entrevistas).
+  **Fio de todas as conversas (16/12): "resoluções que trazem soluções"** —
+  RDC 1002 (ambiente) + CFO 295 (profissional) sempre juntas, origem do
+  Projeto Cultura de Segurança; analogia do cinto de segurança e da Lei Seca
+  (norma estranhada, depois hábito porque protege); cada episódio com um caso
+  clínico ancorado em artigo (ex.: anafilaxia, Stories 10X).
 - **Live gratuita Habilitação (21/12): CANCELADA** — nenhum inscrito
   (decisão de 16/12). Dúvidas seguem no individual / episódio do podcast.
   Podcast da casa: **Gruponitroodonto** (desde ago/2021); episódio-convite
