@@ -156,6 +156,8 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   Inclusão, Autismo sem Culpa e Entre Nós (05/01 a Carla atende no Rio);
   14/01 retomada. Lembretes na Google Agenda. **12 e 13/01: Carla em
   Brasília (Comissão do CFO), quase sem atividade: não agendar nada com ela.**
+  **Gravações de podcast só a partir de 15/02/2027** (31/01–14/02 fechado:
+  pós-CIOSP e Carnaval); no máximo duas por mês.
   Mensagens de fim de ano (envio ter 22/12) ficam no Claude Docs "Mastermind
   2027 — agenda e início", seção "Fim de ano 2026".
 - **SOBRASO:** a Carla **integra a diretoria até abril/2027** e é **presidente
