@@ -139,15 +139,14 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   página, pauta quente CFO 295 + RDC 1002, tabela de acompanhamento.
   Cortes de maior alcance: Sondar 184 mil (história da odontologia) e 26 mil
   (anestesia médica × sedação). Odontologia sem Medo descartado (sem entrevistas).
-- **Live gratuita Habilitação** (seg 21/12, 19h30, sujeita a **mínimo de 15
-  inscritos até 18/12**; com menos, respostas individuais + episódio do
-  podcast). Inscrição: HABILITAÇÃO no WhatsApp (21) 93500-3307 (TRILHA é a
-  palavra da Trilha 295). Base: Guia de Preenchimento do Requerimento e do
-  Anexo I – Memorial Descritivo (7 passos, PDF já na comunidade, 300+
-  pessoas). Podcast da casa: **Gruponitroodonto** (desde ago/2021); convite
-  vai no episódio open.spotify.com/episode/5bnqozUqWBaZbUrk6BsWCt (o "Comece
-  por aqui" está desatualizado, não usar). Lembretes na agenda: 10/12, 16/12,
-  18/12, 21/12.
+- **Live gratuita Habilitação (21/12): CANCELADA** — nenhum inscrito
+  (decisão de 16/12). Dúvidas seguem no individual / episódio do podcast.
+  Podcast da casa: **Gruponitroodonto** (desde ago/2021); episódio-convite
+  open.spotify.com/episode/5bnqozUqWBaZbUrk6BsWCt (o "Comece por aqui" está
+  desatualizado, não usar). Guia de Preenchimento (7 passos) fixado na
+  comunidade (300+ pessoas).
+- **SOBRASO:** a Carla **integra a diretoria até abril/2027** e é **presidente
+  eleita para o biênio 2027–2028**. Usar "presidente eleita"; não "preside".
 - **Mastermind 2027** (atualizado em 12/12/2026; vale o Claude Docs
   "Mastermind 2027 — agenda e início", https://claude.ai/artifact/MPTkE31jyVwhWFku2eyBXp,
   ligado ao "Plano Odisseia — Ano 1 unificado",
@@ -167,8 +166,11 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   dossiê original tem números errados: usar só a versão conferida.
 
 ## Pendências / próximos passos
-- ~~Confirmar a data-limite exata do prazo da CFO~~ **Confirmado (guia da
-  Carla):** requerimento de habilitação por experiência até **27/01/2027**,
+- **Prazo da CFO PRORROGADO em 15/12/2026 por mais 180 dias** (informado
+  pela Carla; confirmar número da resolução e a nova data exata antes de
+  usar). Rever todo material que usa "janeiro de 2027"/"27/01/2027" como
+  escassez, a começar pela página do SAVO (escassez só real).
+- Prazo original: requerimento de habilitação por experiência até **27/01/2027**,
   180 dias da publicação no DOU (arts. 40 e 59 da CFO 295/2026). A tutela de
   06/08/2026 suspende só a sedação profunda; Básica e Avançada seguem valendo.
   A Básica é pré-requisito da Avançada (arts. 43, 44, II, e 55).
