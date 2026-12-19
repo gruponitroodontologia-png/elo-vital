@@ -40,8 +40,10 @@
   https://claude.ai/artifact/HjrWsq7giVDM7NxdQqUfBb
 - **Datas Turma 1 (ADIADA — jan/2027):** não houve quórum para 5-6/12.
   Presencial **22 e 23 de janeiro de 2027** (9h–19h), Rio de Janeiro.
-  Telepresencial (4 encontros ao vivo): **datas a definir** ("data em breve").
-  Na página, cabeçalhos dos módulos: "Ao vivo · 4h · data em breve".
+  Telepresencial (4 encontros ao vivo, **18h–22h**): **M01 qui 14/01** (abertura) ·
+  **M02 seg 18/01** · **M03 ter 19/01** · **M04 qua 20/01** (todos jan/2027).
+  Na página, cabeçalhos dos módulos já com data (ex.: "Ao vivo · 4h · Qui 14/01 ·
+  18h–22h"). JSON-LD startDate=2027-01-14, endDate=2027-01-23.
 - **Programa (ordem atual):** 01 Monitorização (Profª Sandra Chicharo) ·
   02 Fundamentação Jurídica (Carla Gamba e Danielle Coelho) · 03 Avaliação
   Clínica e Populações Especiais (Carla e Danielle) · 04 Farmacologia e
@@ -138,7 +140,8 @@ Doc (Claude Docs): "Guia Interno Nitro de Vendas e Sedução"
   imagens); citações entram como **legenda**, não precisam ser faladas.
 
 ## Pendências / próximos passos
-- **Definir e divulgar as datas telepresenciais** da turma de jan/2027.
+- ~~Definir e divulgar as datas telepresenciais da turma de jan/2027.~~ ✅
+  Feito: 14, 18, 19 e 20/01/2027, 18h–22h (M01→14, M02→18, M03→19, M04→20).
 - Comunicado de adiamento (5-6/12 → 22-23/01) já redigido; sem promessa de
   prazo do CFO.
 - Confirmar a **data-limite exata + artigo** do prazo da CFO (hoje usamos
